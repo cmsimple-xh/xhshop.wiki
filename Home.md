@@ -1,1 +1,1 @@
-Welcome to the xhshop wiki!
+Welcome to the xhshop wiki! See also the [[second page|Second page]].
