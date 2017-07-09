@@ -1,1 +1,24 @@
-xxx
+Was benötigen wir für einen Shop? &ndash; Klar, eine Shop-Seite! Also fangen wir an.
+
+## Shop-Seiten anlegen
+
+Logge dich in CMSimple_XH ein und erstelle mit dem Pagemanager (`Adminmenü ⇒ Seiten`) eine neue Seite `Shop`.
+
+Da du gerade im Pagemanager bist, kannst du auch gleich noch zwei weitere Seiten anlegen, nämlich `AGB` und `Versandkosten`. Diese Seiten wirst du in Deutschland und den meisten anderen Ländern auf jeden Fall benötigen. Oft ist es praktisch, wenn diese Seiten Unterseiten von `Shop` sind.
+
+Fertig? Gut. Gehe nun in den Bearbeitungsmodus und wechsle auf die neu angelegte Seite `Shop`. Auf dieser Seite gibst du jetzt den Pluginaufruf ein. Der „normale“ Aufruf für den XH-Shop lautet:
+
+`{{{display_shop();}}}`
+
+**Hinweis:** _Wenn du den Code von hier kopierst, dann musst du im Editor vor dem Einfügen „Als Text einfügen“ wählen. Am Ende sollte der Aufruf in der html-Ansicht des Editors so aussehen:_
+
+`<div>{{{display_shop();}}}</div>`
+
+Es ist problemlos möglich oberhalb und/oder unterhalb dieses Aufrufes andere Elemente auf der Shop-Seite zu platzieren.
+
+Da haben wir nun schon einige grundlegende Sachen erledigt. Bevor wir den neuen Shop bewundern können, prüfen wir zunächst, ob alle Voraussetzungen für einen erfolgreichen Shop-Betrieb gegeben sind.
+
+Rufe auf: `Admin-Menü ⇒ Plugins ⇒ xhshop` 
+
+***
+Weiter mit [[xxx|xxx]].
