@@ -4,7 +4,7 @@ Was benötigen wir für einen Shop? &ndash; Klar, eine Shop-Seite! Also fangen w
 
 Logge dich in CMSimple_XH ein und erstelle mit dem Pagemanager (`Adminmenü ⇒ Seiten`) eine neue Seite `Shop`.
 
-Da du gerade im Pagemanager bist, kannst du auch gleich noch zwei weitere Seiten anlegen, nämlich `AGB` und `Versandkosten`. Diese Seiten wirst du in Deutschland und den meisten anderen Ländern auf jeden Fall benötigen. Oft ist es praktisch, wenn diese Seiten Unterseiten von `Shop` sind.
+Da du gerade im Pagemanager bist, kannst du auch gleich noch zwei weitere Seiten anlegen &ndash; nämlich `AGB` und `Versandkosten`. Diese Seiten wirst du in Deutschland und den meisten anderen Ländern auf jeden Fall benötigen. Oft ist es praktisch, wenn diese Seiten Unterseiten von `Shop` sind.
 
 Fertig? Gut. Gehe nun in den Bearbeitungsmodus und wechsle auf die neu angelegte Seite `Shop`. Auf dieser Seite gibst du jetzt den Pluginaufruf ein. Der „normale“ Aufruf für den XH-Shop lautet:
 
