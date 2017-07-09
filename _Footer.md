@@ -1,1 +1,1 @@
-XH-Shop Download: https://github.com/cmsimple-xh/xhshop/releases
+**XH-Shop Download:** https://github.com/cmsimple-xh/xhshop/releases
