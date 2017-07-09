@@ -22,7 +22,7 @@ Rufe die System-Prüfung auf: `Admin-Menü ⇒ Plugins ⇒ xhshop`
 
 Wenn du hier nur "grün" zu sehen bekommst, ist alles in Ordnung. Falls nicht, musst du dich jetzt um die Beseitigung der Fehlermeldungen und/oder Warnungen kümmern.
 
-Geschafft? Okay, dann schen wir uns mal den Shop an. Schalt auf `Vorschau` und rufe deinen neuen `Shop` auf.
+Geschafft? Okay, dann schauen wir uns mal den Shop an. Schalt auf `Vorschau` und rufe deinen neuen `Shop` auf.
 
 ***
 Weiter mit [[xxx|xxx]]
