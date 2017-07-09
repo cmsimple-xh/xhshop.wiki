@@ -4,4 +4,5 @@ XH-Shop ist ein Plugin für das ContentManagementSystem [CMSimple_XH](http://www
 
 Mit XH-Shop ist es möglich, innerhalb einer CMSimple_XH-Installation Waren anzubieten, die online bestellt werden können.
 
-See also the [[second page|Second page]].
+***
+Weiter mit [[Installation|Installation]].
