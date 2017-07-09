@@ -16,9 +16,13 @@ Fertig? Gut. Gehe nun in den Bearbeitungsmodus und wechsle auf die neu angelegte
 
 Es ist problemlos möglich oberhalb und/oder unterhalb dieses Aufrufes andere Elemente auf der Shop-Seite zu platzieren.
 
-Da haben wir nun schon einige grundlegende Sachen erledigt. Bevor wir den neuen Shop bewundern können, prüfen wir zunächst, ob alle Voraussetzungen für einen erfolgreichen Shop-Betrieb gegeben sind.
+Nach dem Speichern der Shop-Seite haben wir nun schon einige grundlegende Sachen erledigt. Bevor wir den neuen Shop bewundern können, prüfen wir zunächst, ob alle Voraussetzungen für einen erfolgreichen Shop-Betrieb gegeben sind.
 
-Rufe auf: `Admin-Menü ⇒ Plugins ⇒ xhshop` 
+Rufe die System-Prüfung auf: `Admin-Menü ⇒ Plugins ⇒ xhshop`
+
+Wenn du hier nur "grün" zu sehen bekommst, ist alles in Ordnung. Falls nicht, musst du dich jetzt um die Beseitigung der Fehlermeldungen und Warnungen kümmern.
+
+Geschafft? Okay, dann schen wir uns mal den Shop an. Schalt auf `Vorschau` und rufe deinen neuen `Shop` auf.
 
 ***
-Weiter mit [[xxx|xxx]].
+Weiter mit [[xxx|xxx]]
