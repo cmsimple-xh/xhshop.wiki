@@ -20,7 +20,7 @@ Nach dem Speichern der Shop-Seite haben wir nun schon einige grundlegende Sachen
 
 Rufe die System-Prüfung auf: `Admin-Menü ⇒ Plugins ⇒ xhshop`
 
-Wenn du hier nur "grün" zu sehen bekommst, ist alles in Ordnung. Falls nicht, musst du dich jetzt um die Beseitigung der Fehlermeldungen und Warnungen kümmern.
+Wenn du hier nur "grün" zu sehen bekommst, ist alles in Ordnung. Falls nicht, musst du dich jetzt um die Beseitigung der Fehlermeldungen und/oder Warnungen kümmern.
 
 Geschafft? Okay, dann schen wir uns mal den Shop an. Schalt auf `Vorschau` und rufe deinen neuen `Shop` auf.
 
