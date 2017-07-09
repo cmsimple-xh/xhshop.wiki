@@ -1,1 +1,1 @@
-Test footer
+XH-Shop Download: https://github.com/cmsimple-xh/xhshop/releases
