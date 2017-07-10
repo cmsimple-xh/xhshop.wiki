@@ -18,6 +18,7 @@ Es ist problemlos möglich oberhalb und/oder unterhalb dieses Aufrufes andere El
 
 Nach dem Speichern der Shop-Seite haben wir nun schon einige grundlegende Sachen erledigt. Bevor wir den neuen Shop bewundern können, prüfen wir zunächst, ob alle Voraussetzungen für einen erfolgreichen Shop-Betrieb gegeben sind.
 
+## Alles in Ordnung?
 Rufe die System-Prüfung auf: `Admin-Menü ⇒ Plugins ⇒ xhshop`
 
 Wenn du hier nur "grün" zu sehen bekommst, ist alles in Ordnung. Falls nicht, musst du dich jetzt um die Beseitigung der Fehlermeldungen und/oder Warnungen kümmern.
