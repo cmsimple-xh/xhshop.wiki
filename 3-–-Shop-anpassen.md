@@ -1,4 +1,4 @@
 Hoffentlich hat bisher alles geklappt. Du siehst den Shop nun in seinem Auslieferungszustand &ndash; mit Beispielartikeln, Preisen, Versandkosten usw., die mit deinem zukünftigen Shop nichts oder nur wenig zu tun haben. Da müssen wir an die grundlegenden Shop-Einstellungen ran. Auf geht’s!
 
-# Den Shop anpassen
+## Den Shop anpassen
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
