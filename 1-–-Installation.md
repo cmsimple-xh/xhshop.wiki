@@ -7,4 +7,4 @@
 Im Download-Paket sind einige Beispielartikel mit Bildern enthalten. Die Bilder für den Shop befinden sich im Ordner `userfiles/images/shop/`. Es empfiehlt sich, diese Bilder zunächst ebenfalls in den gleichen Ordner deiner CMSimple_XH-Installation zu kopieren. Später – wenn du deine eigenen Artikel eingepflegt hast – kannst du diese Beispielbilder löschen.
 
 ***
-Weiter mit [[Start|2 Start]]
+Weiter mit [[Start|2 – Start]]
