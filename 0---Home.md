@@ -4,4 +4,4 @@
 Mit XH-Shop ist es möglich, innerhalb einer CMSimple_XH-Installation Waren/ Produkte/ Artikel anzubieten, die online bestellt werden können.
 
 ***
-Weiter mit [[Installation|1 – Installation]]
+Weiter mit [[Installation|1 - Installation]]
