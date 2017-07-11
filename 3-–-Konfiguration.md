@@ -1,3 +1,9 @@
+[Abschnitt: Shop](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration/_edit#abschnitt-shop)<br>
+[Abschnitt: Contact](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration/_edit#abschnitt-contact)
+
+
+***
+
 Hoffentlich hat bisher alles geklappt. Du siehst den Shop nun in seinem Auslieferungszustand &ndash; mit Beispielartikeln, Preisen, Versandkosten usw., die mit deinem zukünftigen Shop nichts oder nur wenig zu tun haben. Da müssen wir an die grundlegenden Shop-Einstellungen ran. Auf geht’s!
 
 ## Den Shop konfigurieren
