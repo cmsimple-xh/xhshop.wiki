@@ -28,4 +28,4 @@ Wenn du hier nur "grün" zu sehen bekommst, ist alles in Ordnung. Falls nicht, m
 Geschafft? Okay, dann schauen wir uns mal den Shop an. Schalte auf `Vorschau` und rufe deinen neuen `Shop` auf.
 
 ***
-Weiter mit [[Shop anpassen|3 – Shop anpassen]]
+Weiter mit [[Shop konfigurieren|3 – Konfiguration]]
