@@ -8,3 +8,11 @@ Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unt
 > **Hinweis:** _Gehe hier bitte sehr sorgfältig vor. Alles, was du hier tust, hat schwerwiegende Auswirkungen auf deinen Shop. Die Beispielkonfiguration solltest du in jedem Fall mit deinen eigenen Daten überschreiben. Gehe Punkt für Punkt **alles** durch._
 
 An dieser Stelle noch ein wichtiger Tipp. Falls du deinen Shop **online** &ndash; also nicht lokal auf deinem eigenen Rechner &ndash; konfigurierst, solltest du als Erstes **den Shop in den Wartungsmodus versetzen**. Bedenke: Alles, was du online tust, ist für Besucher deiner Seite sofort sichtbar. Entferne als sofort den Haken beim ersten Punkt in der Konfiguration `Published`! Speichern nicht vergessen.
+
+### Abschnitt SHOP
+- `Published` &ndash; Wie eben beschrieben. `Haken an` bedeutet, dass der Shop veröffentlicht ist.
+- `Minimum order` &ndash; Hier legst du fest, ab welchem Mindestbestellwert du Bestellungen entgegennimmst. Der Mindestbestellwert setzt sich zusammen aus [Warenwert + Versandkosten].
+Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kein** Mindestbestellwert.
+- `Default currency` und `Currency code` &ndash; Achtung! Diese beiden Werte müssen zueinander passen. Im ersten Feld gibst du das Währungssymbol für deinen Shop ein (€, $, £, ¥ &hellip;) &ndash; im zweiten muss der dazu passende Währungscode nach ISO 4217 stehen (EUR, USD, GBP, JPY &hellip;). Der 3-stellige Code wird z.B. für die PayPal-Abwicklung benötigt.
+- `Image folder` &ndash; 
+
