@@ -4,3 +4,5 @@ Hoffentlich hat bisher alles geklappt. Du siehst den Shop nun in seinem Ausliefe
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
 
 Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unterteilt. Fast immer gibt es einen Erklärungstext zu den einzelnen Punkten, wenn man mit der Maus über das Fragezeichen (?) fährt.
+
+> **Hinweis:** _Gehe hier bitte sehr sorgfältig vor. Alles, was du hier tust, hat schwerwiegende Auswirkungen auf deinen Shop. Die Beispielkonfiguration solltest du in jedem Fall mit deinen eigenen Daten überschreiben. Gehe Punkt für Punkt **alles** durch._
