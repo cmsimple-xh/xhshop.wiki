@@ -9,7 +9,8 @@ Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unt
 
 An dieser Stelle noch ein wichtiger Tipp. Falls du deinen Shop **online** &ndash; also nicht lokal auf deinem eigenen Rechner &ndash; konfigurierst, solltest du als Erstes **den Shop in den Wartungsmodus versetzen**. Bedenke: Alles, was du online tust, ist für Besucher deiner Seite sofort sichtbar. Entferne als sofort den Haken beim ersten Punkt in der Konfiguration `Published`! Speichern nicht vergessen.
 
-### Abschnitt SHOP
+### Abschnitt: SHOP
+Hier werden allgemeine Shop-Einstellungen vorgenommen.
 - `Published` &ndash; Wie eben beschrieben. `Haken an` bedeutet, dass der Shop veröffentlicht ist.
 - `Minimum order` &ndash; Hier legst du fest, ab welchem Mindestbestellwert du Bestellungen entgegennimmst. Der Mindestbestellwert setzt sich zusammen aus [Warenwert + Versandkosten].
 Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kein** Mindestbestellwert.
@@ -17,4 +18,8 @@ Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kei
 - `Image folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Artikel-Bilder gespeichert werden. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
 - `Preview folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Vorschau-Bilder gespeichert werden. Kann von `Image Folder` abweichen. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
 
-
+### Abschnitt: CONTACT
+Deine und die Kontaktdaten deines Shops werden hier festgelegt.
+- `Order email` &ndash; Die E-Mail-Adresse, an die die Bestellungen gehen sollen. Ohne die wirst du niemals erfahren, ob oder was jemand bestellt hat!
+- `Company name` &ndash Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
+- `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
