@@ -21,5 +21,5 @@ Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kei
 ### Abschnitt: CONTACT
 Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Order email` &ndash; Die E-Mail-Adresse, an die die Bestellungen gehen sollen. Ohne die wirst du niemals erfahren, ob oder was jemand bestellt hat!
-- `Company name` &ndash Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
+- `Company name` &ndash; Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
 - `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
