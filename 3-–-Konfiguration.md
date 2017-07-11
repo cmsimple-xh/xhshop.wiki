@@ -3,4 +3,4 @@ Hoffentlich hat bisher alles geklappt. Du siehst den Shop nun in seinem Ausliefe
 ## Den Shop konfigurieren
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
 
-Wie bei CMSimple_XH üblich, werden Einstellungsmöglichkeiten in Abschnitte unterteilt und (fast immer) mit einem Erklärungstext &ndash; mit der Maus über das Fragezeichen (?) fahren &ndash; versehen.
+Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unterteilt. Fast immer gibt es einen Erklärungstext &ndash; mit der Maus über das Fragezeichen (?) fahren.
