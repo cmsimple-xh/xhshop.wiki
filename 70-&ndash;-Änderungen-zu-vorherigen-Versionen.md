@@ -1,0 +1,2 @@
+## Änderungen zum wellrad-Shop
+**Shop-Bilder** und die dazugehörigen Vorschaubilder können jetzt in jeweils eigenen Ordnern gespeichert werden. Das erhöht die Übersichtlichkeit, auch in Bezug zu anderen Bildern, die auf der Website verwendet werden. Die Speicherorte können in der Plugin-Konfiguration im [Abschnitt: Shop](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-shop) festgelegt werden.
