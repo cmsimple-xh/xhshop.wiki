@@ -6,13 +6,13 @@ Logge dich in CMSimple_XH ein und erstelle mit dem Pagemanager (`Adminmenü ⇒ 
 
 Da du gerade im Pagemanager bist, kannst du auch gleich noch zwei weitere Seiten anlegen &ndash; nämlich `AGB` und `Versandkosten`. Diese Seiten wirst du in Deutschland und den meisten anderen Ländern auf jeden Fall benötigen. Oft ist es praktisch, wenn diese Seiten Unterseiten von `Shop` sind.
 
-**Hinweis:** _Es ist empfehlenswert, die hier vorgeschlagenen Seitennamen vorerst zu übernehmen. Die kannst du später beliebig ändern. Die gelieferte Beispiel-Konfiguration des Shops nutzt aber genau diese Namen, um überhaupt zu funktionieren._
+> **Hinweis:** _Es ist empfehlenswert, die hier vorgeschlagenen Seitennamen vorerst zu übernehmen. Die kannst du später beliebig ändern. Die gelieferte Beispiel-Konfiguration des Shops nutzt aber genau diese Namen, um überhaupt zu funktionieren._
 
 Fertig? Gut. Gehe nun in den Bearbeitungsmodus und wechsle auf die neu angelegte Seite `Shop`. Auf dieser Seite gibst du jetzt den Pluginaufruf ein. Der „normale“ Aufruf für den XH-Shop lautet:
 
 `{{{display_shop();}}}`
 
-**Hinweis:** _Wenn du den Code von hier kopierst, dann musst du im Editor vor dem Einfügen „Als Text einfügen“ wählen. Am Ende sollte der Aufruf in der html-Ansicht des Editors so aussehen:_
+> **Hinweis:** _Wenn du den Code von hier kopierst, dann musst du im Editor vor dem Einfügen „Als Text einfügen“ wählen. Am Ende sollte der Aufruf in der html-Ansicht des Editors so aussehen:_
 
 `<div>{{{display_shop();}}}</div>`
 
