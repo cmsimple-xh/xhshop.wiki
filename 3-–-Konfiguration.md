@@ -1,7 +1,7 @@
 zu Abschnitt: [Shop](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-shop)<br>
 zu Abschnitt: [Contact](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-contact)<br>
 zu Abschnitt: [Taxes](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-taxes)<br>
-
+zu Abschnitt: [Categories](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-categories)<br>
 
 ***
 
@@ -41,4 +41,9 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Vat full` &ndash; Der aktuelle Standard-Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt. Voreinstellung: `19`
 - `Vat reduced` &ndash; Der aktuelle ermäßigte Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt. Voreinstellung: `7`
 - `Vat default full` &ndash; Wenn angehakt, wird der Standard-Steuersatz als Vorgabe für neue Artikel verwendet.
-- `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden. 
+- `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden.
+
+### Abschnitt: CATEGORIES
+Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden ~~[hier](xxx)~~ beschrieben.
+- `Use categories` &ndash; Entscheide, ob du in deinem Shop Kategorien verwenden willst. Standard: `an`.
+- `Allow show all` &ndash; Soll `Alle Artikel` in der Kategorieauswahl angezeigt werden? Standard: `an`.
