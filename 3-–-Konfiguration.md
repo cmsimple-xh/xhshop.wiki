@@ -29,3 +29,10 @@ Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Order email` &ndash; Die E-Mail-Adresse, an die die Bestellungen gehen sollen. Ohne die wirst du niemals erfahren, ob oder was jemand bestellt hat!
 - `Company name` &ndash; Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
 - `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
+
+### Abschnitt: Taxes
+In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
+- `Vat full` &ndash; Der aktuelle Standard-Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt.
+- `Vat reduced` &ndash; Der aktuelle ermäßigte Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt.
+- `Vat default full` &ndash; Wenn angehakt, wird der Standard-Steuersatz als Vorgabe für neue Artikel verwendet.
+- `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden. 
