@@ -5,7 +5,12 @@ zu Abschnitt: [Taxes](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Kon
 
 ***
 
-**Upps,** das war wohl nichts. Mit Sicherheit siehst du den Shop noch gar nicht, sondern einen Hinweis darauf, dass sich der Shop gerade in Bearbeitung befindet. Und &ndash; das ist gut so! Ab hier müssen wir unterscheiden, ob du die Einrichtung des Shops direkt **online** auf deinem Server vornimmst, oder ob du es in einer lokalen Testumgebung (wie z.B. xampp) tust.
+## Shop-Vorschau
+**Upps,** das war wohl nichts. Mit Sicherheit siehst du den Shop noch gar nicht, sondern einen Hinweis darauf, dass sich der Shop gerade in Bearbeitung befindet. Und &ndash; das ist gut so! Ab hier müssen wir unterscheiden, ob du die Einrichtung des Shops direkt **online** auf deinem Server vornimmst, oder ob du es in einer lokalen Testumgebung (wie z.B. xampp) tust. Beides ist möglich &ndash; es gibt aber einiges zu bedenken.
+
+Der Shop befindet sich noch in seinem Auslieferungszustand &ndash; mit Beispielartikeln, Preisen, Versandkosten usw., die mit deinem zukünftigen Shop nichts oder nur wenig zu tun haben. Wird der Shop veröffentlicht (`published`), ist er sofort funktionsfähig und es _könnten_ Bestellungen getätigt werden. Das wäre zum jetzigen Zeitpunkt aber gar nicht gut. Aus diesem Grunde wird der Shop im Wartungsmodus ausgeliefert. Logisch &ndash; oder?
+
+??????????
 
 Hoffentlich hat bisher alles geklappt. Du siehst den Shop nun in seinem Auslieferungszustand &ndash; mit Beispielartikeln, Preisen, Versandkosten usw., die mit deinem zukünftigen Shop nichts oder nur wenig zu tun haben. Da müssen wir an die grundlegenden Shop-Einstellungen ran. Auf geht’s!
 
