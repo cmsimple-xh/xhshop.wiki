@@ -15,8 +15,8 @@ Also, was tun? Bist du **online** auf deinem Server, solltest du den Shop &ndash
 
 Alle, die sowieso lokal arbeiten, können diesen eben beschriebenen Schritt überspringen. Wir wollten ja nun endlich mal sehen, wie der Shop aussieht. Das können wir tun, indem wir den Shop veröffentlichen. Gleich am Beginn des nächsten Kapitels steht, wie das geht.
 
-***
 [top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
+
 ## Den Shop konfigurieren
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
 
