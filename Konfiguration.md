@@ -34,7 +34,7 @@ Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kei
 - `Preview folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Vorschau-Bilder gespeichert werden. Kann von `Image Folder` abweichen. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
 
 ***
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#inhalt)
+[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
 ### Abschnitt: CONTACT
 Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Order email` &ndash; Die E-Mail-Adresse, an die die Bestellungen gehen sollen. Ohne die wirst du niemals erfahren, ob oder was jemand bestellt hat!
@@ -42,7 +42,7 @@ Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
 
 ***
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#inhalt)
+[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
 ### Abschnitt: TAXES
 In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Vat full` &ndash; Der aktuelle Standard-Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt. Voreinstellung: `19`
@@ -51,10 +51,10 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden.
 
 ***
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#inhalt)
+[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
 ### Abschnitt: CATEGORIES
 Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden ~~[hier](xxx)~~ beschrieben.
 - `Use categories` &ndash; Entscheide, ob du in deinem Shop Kategorien verwenden willst.<br>Standard: `an`.
 - `Allow show all` &ndash; Soll `Alle Artikel` in der Kategorieauswahl angezeigt werden?<br>Standard: `an`.
-***
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#inhalt)
+
+[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
