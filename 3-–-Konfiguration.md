@@ -12,7 +12,7 @@ Der Shop befindet sich noch in seinem Auslieferungszustand &ndash; mit Beispiela
 
 Also, was tun? Bist du **online** auf deinem Server, solltest du den Shop &ndash; bis zum Abschluss der Konfiguration und bis du die Beispielartikel durch eigene erstezt hast &ndash; für Besucher deiner Website _nicht auffindbar_ machen. Das heißt, gehe im Bearbeitungsmodus auf die neu angelegte Seite `Shop`, wähle den Reiter `Seite` und entferne den Haken bei `In der Navigation anzeigen?`. Speichern nicht vergessen. Damit ist gewährleistet, dass ein zufälliger Besucher nicht deinen Shop entdeckt und fröhlich die Beispielartikel bestellt. Im Bearbeitungsmodus kannst du nun in aller Ruhe alle Einstellungen vornehmen.
 
-Alle, die sowieso lokal arbeiten, können diesen eben beschriebenen Schritt überspringen. Wir wollten ja nun endlich mal sehen, wie der Shop aussieht. Das können wir, indem wir den Shop veröffentlichen. Gleich am Beginn des nächsten Kapitels steht, wie das geht.
+Alle, die sowieso lokal arbeiten, können diesen eben beschriebenen Schritt überspringen. Wir wollten ja nun endlich mal sehen, wie der Shop aussieht. Das können wir tun, indem wir den Shop veröffentlichen. Gleich am Beginn des nächsten Kapitels steht, wie das geht.
 
 ## Den Shop konfigurieren
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
