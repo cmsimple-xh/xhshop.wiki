@@ -5,14 +5,14 @@ zu Abschnitt: [Taxes](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Kon
 
 ***
 
-## Shop-Vorschau
+## Der Shop im Auslieferungszustand
 **Upps,** das war wohl nichts. Mit Sicherheit siehst du den Shop noch gar nicht, sondern einen Hinweis darauf, dass sich der Shop gerade in Bearbeitung befindet. Und &ndash; das ist gut so! Ab hier müssen wir unterscheiden, ob du die Einrichtung des Shops direkt **online** auf deinem Server vornimmst, oder ob du es in einer lokalen Testumgebung (wie z.B. xampp) tust. Beides ist möglich &ndash; es gibt aber einiges zu bedenken.
 
 Der Shop befindet sich noch in seinem Auslieferungszustand &ndash; mit Beispielartikeln, Preisen, Versandkosten usw., die mit deinem zukünftigen Shop nichts oder nur wenig zu tun haben. Wird der Shop veröffentlicht (`published`), ist er sofort funktionsfähig und es _könnten_ Bestellungen getätigt werden. Das wäre zum jetzigen Zeitpunkt aber gar nicht gut. Aus diesem Grunde wird der Shop im Wartungsmodus ausgeliefert. Logisch &ndash; oder?
 
-??????????
+Also, was tun? Bist du **online** auf deinem Server, solltest du den Shop &ndash; bis zum Abschluss der Konfiguration und bis du die Beispielartikel durch eigene erstezt hast &ndash; für Besucher deiner Website _nicht auffindbar_ machen. Das heißt, gehe im Bearbeitungsmodus auf die neu angelegte Seite `Shop`, wähle den Reiter `Seite` und entferne den Haken bei `In der Navigation anzeigen?`. Speichern nicht vergessen. Damit ist gewährleistet, dass ein zufälliger Besucher nicht deinen Shop entdeckt und fröhlich die Beispielartikel bestellt. Im Bearbeitungsmodus kannst du nun in aller Ruhe alle Einstellungen vornehmen.
 
-Hoffentlich hat bisher alles geklappt. Du siehst den Shop nun in seinem Auslieferungszustand &ndash; mit Beispielartikeln, Preisen, Versandkosten usw., die mit deinem zukünftigen Shop nichts oder nur wenig zu tun haben. Da müssen wir an die grundlegenden Shop-Einstellungen ran. Auf geht’s!
+Alle, die sowieso lokal arbeiten, können diesen eben beschriebenen Schritt überspringen. Wir wollten ja nun endlich mal sehen, wie der Shop aussieht. Das können wir, indem wir den Shop veröffentlichen. Gleich am Beginn des nächsten Kapitels steht, wie das geht.
 
 ## Den Shop konfigurieren
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
@@ -21,11 +21,9 @@ Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unt
 
 > **Hinweis:** _Gehe hier bitte sehr sorgfältig vor. Alles, was du hier tust, hat schwerwiegende Auswirkungen auf deinen Shop. Die Beispielkonfiguration solltest du in jedem Fall mit deinen eigenen Daten überschreiben. Gehe Punkt für Punkt **alles** durch._
 
-An dieser Stelle noch ein wichtiger Tipp. Falls du deinen Shop **online** &ndash; also nicht lokal auf deinem eigenen Rechner &ndash; konfigurierst, solltest du als Erstes **den Shop in den Wartungsmodus versetzen**. Bedenke: Alles, was du online tust, ist für Besucher deiner Seite sofort sichtbar. Entferne als sofort den Haken beim ersten Punkt in der Konfiguration `Published`! Speichern nicht vergessen.
-
 ### Abschnitt: SHOP
 Hier werden allgemeine Shop-Einstellungen vorgenommen.
-- `Published` &ndash; Wie eben beschrieben. `Haken an` bedeutet, dass der Shop veröffentlicht ist.
+- `Published` &ndash; Wie eben beschrieben. `Haken an` bedeutet, dass der Shop veröffentlicht ist. `Haken aus` versetzt den Shop in den Wartungsmodus. Die Besucher erhalten einen entsprechenden Hinweis, sehen aber keine Artikel und können nichts bestellen.
 - `Minimum order` &ndash; Hier legst du fest, ab welchem Mindestbestellwert du Bestellungen entgegennimmst. Der Mindestbestellwert setzt sich zusammen aus [Warenwert + Versandkosten].
 Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kein** Mindestbestellwert.
 - `Default currency` und `Currency code` &ndash; Achtung! Diese beiden Werte müssen zueinander passen. Im ersten Feld gibst du das Währungssymbol für deinen Shop ein (€, $, £, ¥&nbsp;&hellip;) &ndash; im zweiten muss der dazu passende Währungscode nach ISO 4217 stehen (EUR, USD, GBP, JPY&nbsp;&hellip;). Der 3-stellige Code wird z.B. für die PayPal-Abwicklung benötigt.
