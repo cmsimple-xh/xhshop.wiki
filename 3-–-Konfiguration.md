@@ -27,8 +27,8 @@ Hier werden allgemeine Shop-Einstellungen vorgenommen.
 - `Minimum order` &ndash; Hier legst du fest, ab welchem Mindestbestellwert du Bestellungen entgegennimmst. Der Mindestbestellwert setzt sich zusammen aus [Warenwert + Versandkosten].
 Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kein** Mindestbestellwert.
 - `Default currency` und `Currency code` &ndash; Achtung! Diese beiden Werte müssen zueinander passen. Im ersten Feld gibst du das Währungssymbol für deinen Shop ein (€, $, £, ¥&nbsp;&hellip;) &ndash; im zweiten muss der dazu passende Währungscode nach ISO 4217 stehen (EUR, USD, GBP, JPY&nbsp;&hellip;). Der 3-stellige Code wird z.B. für die PayPal-Abwicklung benötigt.
-- `Image folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Artikel-Bilder gespeichert werden. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `./shop/`
-- `Preview folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Vorschau-Bilder gespeichert werden. Kann von `Image Folder` abweichen. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `./shop/`
+- `Image folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Artikel-Bilder gespeichert werden. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
+- `Preview folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Vorschau-Bilder gespeichert werden. Kann von `Image Folder` abweichen. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
 
 ### Abschnitt: CONTACT
 Deine und die Kontaktdaten deines Shops werden hier festgelegt.
