@@ -1,5 +1,6 @@
 [Abschnitt: Shop](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-shop)<br>
 [Abschnitt: Contact](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-contact)
+[Abschnitt: Taxes](https://github.com/cmsimple-xh/xhshop/wiki/3-%E2%80%93-Konfiguration#abschnitt-taxes)
 
 
 ***
