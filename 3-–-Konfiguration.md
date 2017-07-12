@@ -36,7 +36,7 @@ Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Company name` &ndash; Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
 - `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
 
-### Abschnitt: Taxes
+### Abschnitt: TAXES
 In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Vat full` &ndash; Der aktuelle Standard-Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt.
 - `Vat reduced` &ndash; Der aktuelle ermäßigte Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt.
