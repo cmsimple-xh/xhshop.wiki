@@ -9,6 +9,8 @@ Die html-Ausgabe des XH-Shops wird komplett über Templates gesteuert. Diese sin
 
 Wenn du lieber die Originaldateien nicht verändern möchtest – und das solltest du wirklich nur mit äußerster Vorsicht tun –, dann kopiere einfach die gewünschten Dateien (zum Beispiel für das Frontend) in den Ordner `xhshop/theme/frontend/`. Mit diesen Dateien kannst du gefahrlos experimentieren. Der XH-Shop wird bei jedem Aufruf schauen, ob Dateien in diesem Ordner vorhanden sind. Falls ja, wird er diese Dateien vorrangig für die Ausgabe verwenden. Ist etwas schief gegangen, kannst du deine veränderten Dateien umbenennen oder entfernen – der XH-Shop wird dann wieder die Original-Dateien verwenden. Das ist doch beruhigend &ndash; oder?
 
+[top](#auf-dieser-seite)
+
 ## Der Warenkorb-Button
 Werden Waren in den Warenkorb gelegt, erscheint auf allen CMS-Seiten oberhalb des Seiteninhalts, ein Button mit der Anzahl der bereits bestellten Artikel. Der Button ist ein Link direkt zum Warenkorb.
 
@@ -33,6 +35,8 @@ if (!strpos(file_get_contents($pth['file']['template']), '$xhsCartPreview')) {
 }
 ```
 
+[top](#auf-dieser-seite)
+
 ## Die Kategorie-Auswahl
 > Dieses Kaptitel musst du nur lesen, wenn du deine Artikel _Gruppen zugehörig_ &ndash; das heißt in Kategorien &ndash; anbieten willst und eine alternative Kategorieauswahl wünschst. Wie man Kategorien anlegt und verwaltet, wird [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) besprochen.
 
@@ -44,3 +48,6 @@ Finde in deinem Haupt-Template einen passenden Platz (in einer Newsbox, in einem
 <?php echo $xhsController->shopToc(); ?>
 ```
 An dieser Stelle wird ein Menü mit all deinen Kategorien (ein Liste, ähnlich der von CMSimple_XH) erscheinen. Und zwar auf allen CMS-Seiten. Mit CSS kannst du das Menü nach deinen Wünschen gestalten.
+
+[top](#auf-dieser-seite)
+
