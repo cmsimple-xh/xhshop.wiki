@@ -1,3 +1,0 @@
-## Artikel anlegen
-
-##Artikel bearbeiten
