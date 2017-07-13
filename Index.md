@@ -1,3 +1,5 @@
-- Kategorien
+- **Kategorien**
     - [Konfiguration, Abschnitt: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories)
+        - Kategorien verwenden?
+        - "Alle Artikel" anzeigen?
     - [Kategorien](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien)
