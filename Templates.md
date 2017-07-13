@@ -1,9 +1,5 @@
 #### Auf dieser Seite:
 * [Shop-Templates ändern](#shop-templates-%C3%A4ndern)
-    * [Abschnitt: Shop](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop)
-    * [Abschnitt: Contact](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact)
-    * [Abschnitt: Taxes](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-taxes)
-    * [Abschnitt: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories)
 
 ***
 
