@@ -55,7 +55,7 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 [top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
 
 ### Abschnitt: CATEGORIES
-Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden ~~[hier](xxx)~~ beschrieben.
+Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) beschrieben.
 - `Use categories` &ndash; Entscheide, ob du in deinem Shop Kategorien verwenden willst.<br>Standard: `an`.
 - `Allow show all` &ndash; Soll `Alle Artikel` in der Kategorieauswahl angezeigt werden?<br>Standard: `an`.
 
