@@ -1,8 +1,15 @@
 Die html-Ausgabe des XH-Shops wird komplett über Templates gesteuert. Diese sind zu finden im Plugin-Ordner `xhshop/templates/`.
 
-Wenn du lieber die Originaldateien nicht verändern möchtest – und das solltest du wirklich nur mit äußerster Vorsicht tun –, dann kopiere einfach die gewünschten Dateien (zum Beispiel für das Frontend) in den Ordner `xhshop/theme/frontend/`. Mit diesen Dateien kannst du gefahrlos experimentieren. XH-Shop wird bei jedem Aufruf schauen, ob Dateien in diesem Ordner vorhanden sind. Falls ja, wird er diese Dateien vorrangig für die Ausgabe verwenden. Ist etwas schief gegangen, kannst du deine veränderten Dateien umbenennen oder entfernen – der XH-Shop wird dann wieder die Original-Dateien verwenden.
+Wenn du lieber die Originaldateien nicht verändern möchtest – und das solltest du wirklich nur mit äußerster Vorsicht tun –, dann kopiere einfach die gewünschten Dateien (zum Beispiel für das Frontend) in den Ordner `xhshop/theme/frontend/`. Mit diesen Dateien kannst du gefahrlos experimentieren. Der XH-Shop wird bei jedem Aufruf schauen, ob Dateien in diesem Ordner vorhanden sind. Falls ja, wird er diese Dateien vorrangig für die Ausgabe verwenden. Ist etwas schief gegangen, kannst du deine veränderten Dateien umbenennen oder entfernen – der XH-Shop wird dann wieder die Original-Dateien verwenden. Das ist doch beruhigend &ndash; oder?
 
-## Der Warenkorb Button
+## Der Warenkorb-Button
+Werden Waren in den Warenkorb gelegt, erscheint auf allen CMS-Seiten oberhalb des Seiteninhalts, ein Button mit der Anzahl der bereits bestellten Artikel. Der Button ist ein Link direkt zum Warenkorb.
+
+Das Aussehen des Buttons wird im Template `xhshop/templates/frontend/cartPreview.tpl` festgelegt. Willst du diesen Button verändern, dann kopiere diese Originaldatei &ndash; wie oben besprochen &ndash; in den Ordner `xhshop/theme/frontend/`. Hier kannst du dich beim Verändern austoben.
+
+### Den Warenkorb-Button an anderer Stelle anzeigen
+Es könnte sein dass dir die festgelegte Position des Warenkorb-Buttons nicht gefällt. Okay. Dann positioniere ihn doch einfach woanders! Das geht so:
+
 
 
 ## Die Kategorie-Auswahl
