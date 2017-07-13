@@ -27,3 +27,12 @@ if (!strpos(file_get_contents($pth['file']['template']), '$xhsCartPreview')) {
 ```
 
 ## Die Kategorie-Auswahl
+> Dieses Kaptitel musst du nur lesen, wenn du deine Artikel _Gruppen zugehörig_ &ndash; das heißt in Kategorien &ndash; anbieten willst.
+
+Normalerweise wird auf der Shop-Startseite, auf der alle Artikel in einer Übersicht aufgelistet sind, am oberen Rand eine Selectbox zur Auswahl der Kategorien angezeigt. Gut. Vielleicht möchtest du aber lieber ein „richtiges“ Kategorie-Menü? Und vielleicht auch noch an einer anderen Stelle? Alles möglich. Lies weiter:
+### Ein alternatives Kategorien-Menü auf allen CMS-Seiten
+Finde in deinem Haupt-Template einen passenden Platz (in einer Newsbox, in einem Co-Content &hellip;) und trage dort ein:
+```php
+<?php echo $xhsController->shopToc(); ?>
+```
+An dieser Stelle wird ein Menü mit all deinen Kategorien (ein Liste, ähnlich der von CMSimple_XH) erscheinen.
