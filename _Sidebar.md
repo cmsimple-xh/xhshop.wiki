@@ -5,6 +5,6 @@
 * [Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration)
 * [Sprache](https://github.com/cmsimple-xh/xhshop/wiki/Sprache)
 * [Templates](https://github.com/cmsimple-xh/xhshop/wiki/Templates)
-* [xhshop vs. wellrad](https://github.com/cmsimple-xh/xhshop/wiki/xhshop-vs.-wellrad)
 * [Tipps](https://github.com/cmsimple-xh/xhshop/wiki/Tipps)
+* [xhshop vs. wellrad](https://github.com/cmsimple-xh/xhshop/wiki/xhshop-vs.-wellrad)
 * [Bekannte Probleme](https://github.com/cmsimple-xh/xhshop/wiki/Bekannte-Probleme)
