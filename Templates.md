@@ -27,7 +27,7 @@ if (!strpos(file_get_contents($pth['file']['template']), '$xhsCartPreview')) {
 ```
 
 ## Die Kategorie-Auswahl
-> Dieses Kaptitel musst du nur lesen, wenn du deine Artikel _Gruppen zugehörig_ &ndash; das heißt in Kategorien &ndash; anbieten willst.
+> Dieses Kaptitel musst du nur lesen, wenn du deine Artikel _Gruppen zugehörig_ &ndash; das heißt in Kategorien &ndash; anbieten willst und eine alternative Kategorieauswahl wünschst. Wie man Kategorien anlegt und verwaltet, wird [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) besprochen.
 
 Normalerweise wird auf der Shop-Startseite, auf der alle Artikel in einer Übersicht aufgelistet sind, am oberen Rand eine Selectbox zur Auswahl der Kategorien angezeigt. Gut. Vielleicht möchtest du aber lieber ein „richtiges“ Kategorie-Menü? Und vielleicht auch noch an einer anderen Stelle? Alles möglich. Lies weiter:
 
