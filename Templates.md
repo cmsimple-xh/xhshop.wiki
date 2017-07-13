@@ -55,7 +55,7 @@ Finde in deinem Haupt-Template einen passenden Platz (in einer Newsbox, in einem
 An dieser Stelle wird ein Menü mit all deinen Kategorien (eine Liste, ähnlich der von CMSimple_XH) erscheinen. Und zwar auf **allen** CMS-Seiten. Mit CSS kannst du das Menü nach deinen Wünschen gestalten.
 
 ### Ein alternatives Kategorie-Menü nur auf der Shop-Seite
-Falls deine Website eigentlich viele ander Themen behandelt und der Shop _nur ein Teil_ davon ist, möchtest du vielleicht gar nicht, dass die Kategorien auf **allen** CMS-Seiten zu sehen sind, sondern nur dann, wenn die Seite `Shop` gewählt wurde. Klar doch. Geht auch.
+Falls deine Website eigentlich viele andere Themen behandelt und der Shop _nur ein Teil_ davon ist, möchtest du vielleicht gar nicht, dass die Kategorien auf **allen** CMS-Seiten zu sehen sind, sondern nur dann, wenn die Seite `Shop` gewählt wurde. Klar doch. Geht auch.
 
 Verfahre genau so, wie oben beschrieben. Nur der einzufügende Code sieht anders aus:
 ```php
