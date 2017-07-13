@@ -10,6 +10,21 @@ Das Aussehen des Buttons wird im Template `xhshop/templates/frontend/cartPreview
 ### Den Warenkorb-Button an anderer Stelle anzeigen
 Es könnte sein dass dir die festgelegte Position des Warenkorb-Buttons nicht gefällt. Okay. Dann positioniere ihn doch einfach woanders! Das geht so:
 
+Füge in deinem Haupt-Template (gemeint ist das Template, welches für die gesamte Website zuständig ist) an der gewünschten Stelle ein:
 
+```php
+<?php echo $wrsCartPreview; ?>
+```
+
+Bäng! Schon steht zukünftig der Warenkorb-Button an der von dir festgelegten Stelle.
+
+Es ist nicht zwingend notwendig, aber um doppelte Aufrufe zu vermeiden solltest du nun noch in der Datei `xhshop/index.php` folgenden Code entfernen oder auskommentieren:
+
+```php
+if (!strpos(file_get_contents($pth['file']['template']), '$xhsCartPreview')) {
+    $c[$s] = $xhsController->cartPreview() . $c[$s];
+}
+```
+@cmb69 - check this!
 
 ## Die Kategorie-Auswahl
