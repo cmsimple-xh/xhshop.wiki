@@ -1,0 +1,1 @@
+## Die Sprach-Konfiguration
