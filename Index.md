@@ -1,3 +1,3 @@
 - Kategorien
-    - [Konfiguration, Abschnitt: Categories](https://github.com/cmsimple-xh/xhshop/wiki/xKonfiguration#abschnitt-categories)
+    - [Konfiguration, Abschnitt: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories)
     - [Kategorien](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien)
