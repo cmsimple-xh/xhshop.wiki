@@ -4,6 +4,7 @@
 * [Start](https://github.com/cmsimple-xh/xhshop/wiki/Start)
 * [Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration)
 * [Sprache](https://github.com/cmsimple-xh/xhshop/wiki/Sprache)
+* [Kategorien](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien)
 * [Artikel/Produkte](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten)
 * [Templates](https://github.com/cmsimple-xh/xhshop/wiki/Templates)
 * [Tipps](https://github.com/cmsimple-xh/xhshop/wiki/Tipps)
