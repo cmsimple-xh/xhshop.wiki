@@ -8,7 +8,7 @@ Werden Waren in den Warenkorb gelegt, erscheint auf allen CMS-Seiten oberhalb de
 Das Aussehen des Buttons wird im Template `xhshop/templates/frontend/cartPreview.tpl` festgelegt. Willst du diesen Button verändern, dann kopiere diese Originaldatei &ndash; wie oben besprochen &ndash; in den Ordner `xhshop/theme/frontend/`. Hier kannst du dich beim Verändern austoben.
 
 ### Den Warenkorb-Button an anderer Stelle anzeigen
-Es könnte sein dass dir die festgelegte Position des Warenkorb-Buttons nicht gefällt. Okay. Dann positioniere ihn doch einfach woanders! Das geht so:
+Es könnte sein, dass dir die festgelegte Position des Warenkorb-Buttons nicht gefällt. Okay. Dann positioniere ihn doch einfach woanders! Das geht so:
 
 Füge in deinem Haupt-Template (gemeint ist das Template, welches für deine gesamte Website zuständig ist) an der gewünschten Stelle ein:
 
