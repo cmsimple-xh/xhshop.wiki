@@ -1,10 +1,10 @@
-### Auf dieser Seite:
-Der Shop im [Auslieferungszustand](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#der-shop-im-auslieferungszustand)<br>
-Den Shop [konfigurieren](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#den-shop-konfigurieren)<br>
-Abschnitt: [Shop](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop)<br>
-Abschnitt: [Contact](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact)<br>
-Abschnitt: [Taxes](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-taxes)<br>
-Abschnitt: [Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories)<br>
+#### Auf dieser Seite:
+* [Der Shop im Auslieferungszustand](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#der-shop-im-auslieferungszustand)<br>
+* [Den Shop konfigurieren](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#den-shop-konfigurieren)<br>
+    * [Abschnitt: Shop](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop)<br>
+    * [Abschnitt: Contact](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact)<br>
+    * [Abschnitt: Taxes](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-taxes)<br>
+    * [Abschnitt: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories)<br>
 
 ***
 
