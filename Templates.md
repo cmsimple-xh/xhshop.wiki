@@ -1,7 +1,9 @@
 #### Auf dieser Seite:
 * [Shop-Templates ändern](#shop-templates-%C3%A4ndern)
-    * [Der Warenkorb-Button](https://github.com/cmsimple-xh/xhshop/wiki/Templates#der-warenkorb-button)
-     * [Die Kategorie-Auswahl](https://github.com/cmsimple-xh/xhshop/wiki/Templates#die-kategorie-auswahl)
+    * [Der Warenkorb-Button](#der-warenkorb-button)
+        * [Den Warenkorb-Button an anderer Stelle anzeigen](#den-warenkorb-button-an-anderer-stelle-anzeigen)
+    * [Die Kategorie-Auswahl](https://github.com/cmsimple-xh/xhshop/wiki/Templates#die-kategorie-auswahl)
+        * [Alternatives Kategorie-Menü auf allen Seiten](#ein-alternatives-kategorie-men%C3%BC-auf-allen-cms-seiten)
 
 ***
 
