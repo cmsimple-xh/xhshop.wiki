@@ -1,10 +1,10 @@
 #### Auf dieser Seite:
-* [Der Shop im Auslieferungszustand](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#der-shop-im-auslieferungszustand)<br>
-* [Den Shop konfigurieren](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#den-shop-konfigurieren)<br>
-    * [Abschnitt: Shop](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop)<br>
-    * [Abschnitt: Contact](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact)<br>
-    * [Abschnitt: Taxes](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-taxes)<br>
-    * [Abschnitt: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories)<br>
+* [Der Shop im Auslieferungszustand](#der-shop-im-auslieferungszustand)
+* [Den Shop konfigurieren](#den-shop-konfigurieren)
+    * [Abschnitt: Shop](#abschnitt-shop)
+    * [Abschnitt: Contact](#abschnitt-contact)
+    * [Abschnitt: Taxes](#abschnitt-taxes)
+    * [Abschnitt: Categories](#abschnitt-categories)
 
 ***
 
@@ -17,7 +17,7 @@ Also, was tun? Bist du **online** auf deinem Server, solltest du den Shop &ndash
 
 Alle, die sowieso lokal arbeiten, können diesen eben beschriebenen Schritt überspringen. Wir wollten ja nun endlich mal sehen, wie der Shop aussieht. Das können wir tun, indem wir den Shop veröffentlichen. Gleich am Beginn des nächsten Kapitels steht, wie das geht.
 
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
+[top](#auf-dieser-seite)
 
 ## Den Shop konfigurieren
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
@@ -35,7 +35,7 @@ Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kei
 - `Image folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Artikel-Bilder gespeichert werden. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
 - `Preview folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Vorschau-Bilder gespeichert werden. Kann von `Image Folder` abweichen. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
 
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
+[top](#auf-dieser-seite)
 
 ### Abschnitt: CONTACT
 Deine und die Kontaktdaten deines Shops werden hier festgelegt.
@@ -43,7 +43,7 @@ Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Company name` &ndash; Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
 - `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
 
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
+[top](#auf-dieser-seite)
 
 ### Abschnitt: TAXES
 In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
@@ -52,11 +52,11 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Vat default full` &ndash; Wenn angehakt, wird der Standard-Steuersatz als Vorgabe für neue Artikel verwendet.
 - `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden.
 
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
+[top](#auf-dieser-seite)
 
 ### Abschnitt: CATEGORIES
 Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) beschrieben.
 - `Use categories` &ndash; Entscheide, ob du in deinem Shop Kategorien verwenden willst.<br>Standard: `an`.
 - `Allow show all` &ndash; Soll `Alle Artikel` in der Kategorieauswahl angezeigt werden?<br>Standard: `an`.
 
-[top](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#auf-dieser-seite)
+[top](#auf-dieser-seite)
