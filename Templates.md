@@ -25,6 +25,5 @@ if (!strpos(file_get_contents($pth['file']['template']), '$xhsCartPreview')) {
     $c[$s] = $xhsController->cartPreview() . $c[$s];
 }
 ```
-@cmb69 - check this!
 
 ## Die Kategorie-Auswahl
