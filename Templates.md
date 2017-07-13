@@ -3,7 +3,8 @@
     * [Der Warenkorb-Button](#der-warenkorb-button)
         * [Den Warenkorb-Button an anderer Stelle anzeigen](#den-warenkorb-button-an-anderer-stelle-anzeigen)
     * [Die Kategorie-Auswahl](https://github.com/cmsimple-xh/xhshop/wiki/Templates#die-kategorie-auswahl)
-        * [Alternatives Kategorie-Menü auf allen Seiten](#ein-alternatives-kategorie-men%C3%BC-auf-allen-cms-seiten)
+        * [Alternatives Kategorie-Menü auf allen CMS-Seiten](#ein-alternatives-kategorie-men%C3%BC-auf-allen-cms-seiten)
+        * [Alternatives Kategorie-Menü nur auf der Shop-Seite](#ein-alternatives-kategorie-men%C3%BC-nur-auf-der-shop-seite)
 
 ***
 
@@ -52,6 +53,18 @@ Finde in deinem Haupt-Template einen passenden Platz (in einer Newsbox, in einem
 <?php echo $xhsController->shopToc(); ?>
 ```
 An dieser Stelle wird ein Menü mit all deinen Kategorien (ein Liste, ähnlich der von CMSimple_XH) erscheinen. Und zwar auf allen CMS-Seiten. Mit CSS kannst du das Menü nach deinen Wünschen gestalten.
+
+### Ein alternatives Kategorie-Menü nur auf der Shop-Seite
+Falls deine Website eigentlich viele ander Themen behandelt und der Shop _nur ein Teil_ davon ist, möchtest du vielleicht gar nicht, dass die Kategorien auf **allen** CMS-Seiten zu sehen sind, sondern nur dann, wenn die Seite `Shop` gewählt wurde. Klar doch. Geht auch.
+
+Verfahre genau so, wie oben beschrieben. Nur der einzufügende Code sieht anders aus:
+```php
+<?php
+    if($su == XHS_URL){
+        echo $xhsController->shopToc();
+    }
+?>
+```
 
 [top](#auf-dieser-seite)
 
