@@ -4,4 +4,4 @@ Das wäre sehr ungünstig, denn **du** müsstest bezahlen.
 
 Das heißt: Setze deinen Mindestbestellwert unbedingt höher an, als die Summe aller gewährten Nachlässe. Oder: Sorge dafür, dass der billigste Artikel immer noch teurer ist als alle möglichen Nachlässe zusammen.
 
-## "template.rtf" für eigene Zwecke anpassen
+## template.rtf für eigene Zwecke anpassen
