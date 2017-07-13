@@ -13,7 +13,7 @@ Es könnte sein, dass dir die festgelegte Position des Warenkorb-Buttons nicht g
 Füge in deinem Haupt-Template (gemeint ist das Template, welches für deine gesamte Website zuständig ist) an der gewünschten Stelle ein:
 
 ```php
-<?php echo $wrsCartPreview; ?>
+<?php echo $xhsCartPreview; ?>
 ```
 
 Bäng! Schon erscheint zukünftig der Warenkorb-Button an der von dir festgelegten Stelle.
