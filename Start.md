@@ -4,6 +4,8 @@ Was benötigen wir für einen Shop? &ndash; Klar, eine Shop-Seite! Also fangen w
 
 Logge dich in CMSimple_XH ein und erstelle mit dem Pagemanager (`Adminmenü ⇒ Seiten`) eine neue Seite `Shop`.
 
+> **Hinweis:** Lege den Shop möglichst nicht als Startseite an. Beachte [dieses Problem](https://github.com/cmsimple-xh/xhshop/wiki/Bekannte-Probleme#startseite-ohne-warenkorb-button).
+
 Da du gerade im Pagemanager bist, kannst du auch gleich noch zwei weitere Seiten anlegen &ndash; nämlich `AGB` und `Versandkosten`. Diese Seiten wirst du in Deutschland und den meisten anderen Ländern auf jeden Fall benötigen. Oft ist es praktisch, wenn diese Seiten Unterseiten von `Shop` sind.
 
 > **Hinweis:** Es ist empfehlenswert, die hier vorgeschlagenen Seitennamen vorerst zu übernehmen. Die kannst du später beliebig ändern. Die gelieferte Beispiel-Konfiguration des Shops nutzt aber genau diese Namen, um überhaupt zu funktionieren.
