@@ -7,9 +7,9 @@ Sämtliche Texte, die durch das Plugin im Frontend, im Backend oder in den Mails
 ### Abschnitt: CONFIG
 Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprachen anbieten willst. Es wird also nötig, bestimmte Einstellungen, die du eigentlich unter `Konfiguration` erwartest hier in der Sprachdatei festzulegen &ndash; also _sprachabhängige Einstellungen_.
 
-- `Shop page` &ndash; Das ist die Startseite deines Shops.
-- `Cos page` &ndash; 
-- `Shippingcosts page` &ndash; ???
+- `Shop page` &ndash; Das ist die Startseite deines Shops. Voreinstellung: `?Shop`
+- `Cos page` &ndash; Link zur AGB-Seite. Voreinstellung: `?Shop/AGB`
+- `Shippingcosts page` &ndash; Link zur Seite Versandkosten. _-noch nicht implementiert-_
 - `Decimal separator` &ndash; 
 - `Thousands separator` &ndash; 
 - `Shipping unit` &ndash; 
