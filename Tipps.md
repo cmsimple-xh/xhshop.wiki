@@ -12,10 +12,16 @@ Das heißt: Setze deinen Mindestbestellwert unbedingt höher an, als die Summe a
 [top](#auf-dieser-seite)
 
 ## template.rtf für eigene Zwecke anpassen
-Die Bestellbestätigungs-E-Mail, die der Shopbetreiber erhält, enthält im Anhang eine Rechnungsvorlage `bill.rtf`. Im günstigsten Fall kannst du diese Datei sogar als Rechnung versenden.
+Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
 
-Die Rechnungsgestaltung ist in der Datei `template.rtf` (Rich Text Format) festgelegt, die im Ordner `xhshop/bills/` liegt. Du kannst `template.rtf` beliebig umgestalten &ndash; Texte, Grafik oder Tabellen hinzufügen, formatieren, ändern oder löschen. Es ist sinnvoll, zu Beginn eine Sicherungskopie von `template.rtf` anzulegen. Das Ergebnis deiner  Änderungen in `template.rtf` siehst du nach einem Testkauf in der `bill.rtf`.
+Die Rechnungsgestaltung ist in der Datei `template.rtf` (Rich Text Format) festgelegt, die im Ordner `xhshop/bills/` liegt. Du kannst `template.rtf` beliebig umgestalten &ndash; Texte, Grafik oder Tabellen hinzufügen, formatieren, ändern oder löschen. Es ist sinnvoll, zu Beginn eine Sicherungskopie von `template.rtf` anzulegen. Das Ergebnis deiner  Änderungen in `template.rtf` siehst du nach einem Testkauf in der angehängten `bill.rtf`.
 
-XH-Shop ersetzt bei der Rechnungsgenerierung nur die in %-Zeichen eingebetteten Platzhalter durch den richtigen Inhalt. Die `%Platzhalter%` werden also mit Inhalt gefüllt. Du kannst sie natürlich auch an andere Textstellen oder in eine selbst gestaltete Tabelle verschieben oder kopieren, oder je nach Bedarf auch löschen. Eine Tabelle (oder mehrere) bietet sich an, wenn du die Daten aus der `bill.rtf` in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Exel) importieren willst. Du brauchst dann nur die Tabellenfelder zu markieren und ziehst sie in deine Datenbank.
+XH-Shop ersetzt bei der Rechnungsgenerierung nur die in %-Zeichen eingebetteten Platzhalter durch den richtigen Inhalt. Die `%Platzhalter%` werden also mit Inhalt gefüllt. Du kannst sie natürlich auch an andere Textstellen oder in eine selbst gestaltete Tabelle verschieben oder kopieren, oder je nach Bedarf auch löschen. 
+
+In die Tabellenzeile mit den Platzhaltern
+`%pa%	%pname% (%pvat%)	%pprice%	%psum%`
+werden vom Shop die gekauften Artikel eingetragen. Für jeden Artikel wird eine neue Zeile hinzugefügt.
+
+Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Exel) zu importieren. Wenn die Daten in einer Tabelle stehen, kannst du die Tabellenfelder markieren und in deine Datenbank ziehen. Bei Bedarf kannst du in `template.rtf` eine eigene Tabelle entwerfen, die alle von dir benötigten Daten enthält, indem du die `%Platzhalter%` in das passende Feld kopierst. Dabei die Schreibweise und Prozentzeichen nicht verändern.
 
 [top](#auf-dieser-seite)
