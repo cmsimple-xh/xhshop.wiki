@@ -7,13 +7,14 @@ Sämtliche Texte, die durch das Plugin im Frontend, im Backend oder in den Mails
 ### Abschnitt: CONFIG
 Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprachen anbieten willst. Es wird also nötig, bestimmte Einstellungen, die du eigentlich unter `Konfiguration` erwartest hier in der Sprachdatei festzulegen &ndash; also _sprachabhängige Einstellungen_.
 
-- `Shop page` &ndash; Das ist die Startseite deines Shops. Voreinstellung: `?Shop`<br>
-Beispiele: französisch `?Boutique`, russisch `?Магазин` &hellip;
+- `Shop page` &ndash; Das ist die Startseite deines Shops. Voreinstellung: `?Shop`
+    - Beispiele: französisch `?Boutique`, russisch `?Магазин` &hellip;
 - `Cos page` &ndash; Link zur AGB-Seite. Voreinstellung: `?Shop/AGB`
 - `Shippingcosts page` &ndash; Link zur Seite Versandkosten. _-noch nicht implementiert-_
 - `Decimal separator` &ndash; Das Zeichen, mit dem Dezimalstellen abgetrennt werden. Das wird in verschiedenen Ländern sehr unterschiedlich gehandhabt. Voreinstellung: `,` (Komma).
-- `Thousands separator` &ndash; Das Zeichen, mit dem Tausenderstellen markiert werden. Voreinstellung: `.` (Punkt)<br>
-Beispiele: Deutschland 1.234.567,00 | USA 1,234,567.00 | Schweiz 1'234'567.00
+- `Thousands separator` &ndash; Das Zeichen, mit dem Tausenderstellen markiert werden. Voreinstellung: `.` (Punkt)
+    - Beispiele: Deutschland 1.234.567,00 | USA 1,234,567.00 | Schweiz 1'234'567.00
 - `Shipping unit` &ndash; Voreinstellung `kg`. Die Versandeinheit deiner Shop-Artikel. Wenn du also Artikel in Stück verkaufst, dann trägst du hier in Deutsch `Stück` ein &ndash; entsprechend in Englisch `Piece`. Soweit klar. Ein Stück ist ein Stück ist ein Piece. Das Gleiche bei _Flaschen_: engl. _Bottle_, franz. _Bouteille_ usw.<br>
 Es gibt aber einen kleinen Stolperstein: Angenommen, du verwendest für Deutsch und andere europäische Sprachen die Einheit `kg`. Willst du nun zum Beispiel auf dem amerikanischen Markt aktiv werden, kommst du vielleicht auf die Idee: Aha, die Amis rechnen doch immer mit Pfund und solchen Sachen. Da nehme ich als Einheit `lb` oder `pd`. Das solltest du nicht tun. Ein Kilogramm ist immer und überall 1000g &ndash; aber nicht gleich ein Pfund (lb)! Also: Entweder in allen Sprachen Kilogramm **oder** Pfund.
-- `Bill dateformat` &ndash; Das Datums-Format, wie es auf der Rechnung `bill.rtf` erscheinen soll. Wähle hier ein Format, wie es in dem jeweiligen Land/ der Sprache üblich ist. Voreinstellung: `d.m.Y` (Hilfe zu [Datumsformaten](http://php.net/manual/de/function.date.php#refsect1-function.date-parameters))
+- `Bill dateformat` &ndash; Das Datums-Format, wie es auf der Rechnung `bill.rtf` erscheinen soll. Wähle hier ein Format, wie es in dem jeweiligen Land/ der Sprache üblich ist. Voreinstellung: `d.m.Y`
+    - (Hilfe zu [Datumsformaten](http://php.net/manual/de/function.date.php#refsect1-function.date-parameters))
