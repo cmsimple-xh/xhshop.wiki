@@ -13,4 +13,4 @@ Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprach
 - `Decimal separator` &ndash; 
 - `Thousands separator` &ndash; 
 - `Shipping unit` &ndash; 
-- `Bill dateformat` &ndash; 
+- `Bill dateformat` &ndash; Das Datums-Format, wie es auf der Rechnung `bill.rtf` erscheinen soll. Wähle hier ein Format, wie es in deinem Land üblich ist. Voreinstellung: `d.m.Y`
