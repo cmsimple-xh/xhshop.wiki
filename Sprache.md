@@ -8,3 +8,9 @@ Sämtliche Texte, die durch das Plugin im Frontend, im Backend oder in den Mails
 Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprachen anbieten willst. Es wird also nötig, bestimmte Einstellungen, die du eigentlich unter `Konfiguration` erwartest hier in der Sprachdatei festzulegen &ndash; also sprachabhängige Einstellungen.
 
 - `Shop page` &ndash; 
+- `Cos page` &ndash; 
+- `Shippingcosts page` &ndash; ???
+- `Decimal separator` &ndash; 
+- `Thousands separator` &ndash; 
+- `Shipping unit` &ndash; 
+- `Bill dateformat` &ndash; 
