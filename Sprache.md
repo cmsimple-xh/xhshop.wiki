@@ -12,7 +12,7 @@ Beispiele: französisch `?Boutique`, russisch `?Магазин` &hellip;
 - `Cos page` &ndash; Link zur AGB-Seite. Voreinstellung: `?Shop/AGB`
 - `Shippingcosts page` &ndash; Link zur Seite Versandkosten. _-noch nicht implementiert-_
 - `Decimal separator` &ndash; Das Zeichen, mit dem Dezimalstellen abgetrennt werden. Das wird in verschiedenen Ländern sehr unterschiedlich gehandhabt. Voreinstellung: `,` (Komma).
-- `Thousands separator` &ndash; Das Zeichen, mit dem Tausenderstellen markiert werden. Voreinstellung: `.` (Pumkt)<br>
+- `Thousands separator` &ndash; Das Zeichen, mit dem Tausenderstellen markiert werden. Voreinstellung: `.` (Punkt)<br>
 Beispiele: Deutschland 1.234.567,00 | USA 1,234,567.00 | Schweiz 1'234'567.00
 - `Shipping unit` &ndash; 
 - `Bill dateformat` &ndash; Das Datums-Format, wie es auf der Rechnung `bill.rtf` erscheinen soll. Wähle hier ein Format, wie es in deinem Land üblich ist. Voreinstellung: `d.m.Y`
