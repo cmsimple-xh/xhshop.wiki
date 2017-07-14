@@ -5,3 +5,6 @@
 Sämtliche Texte, die durch das Plugin im Frontend, im Backend oder in den Mails ausgegeben werden, sind hier zu finden und können – abhängig von der gerade verwendeten Sprache – geändert werden. Das erklärt sich eigentlich alles von selbst. Der erste Abschitt `CONFIG` ist allerdings so wichtig für deinen Shop, dass wir die einzelnen Punkte hier mal zusammen durchgehen werden.
 
 ### Abschnitt: CONFIG
+Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprachen anbieten willst. Es wird also nötig, bestimmte Einstellungen, die du eigentlich unter `Konfiguration` erwartest hier in der Sprachdatei festzulegen &ndash; also sprachabhängige Einstellungen.
+
+- `Shop page` &ndash; 
