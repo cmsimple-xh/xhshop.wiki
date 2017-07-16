@@ -3,7 +3,7 @@
 * [Installation](https://github.com/cmsimple-xh/xhshop/wiki/Installation)
 * [Start](https://github.com/cmsimple-xh/xhshop/wiki/Start)
 * [Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration)
-    * [Versandkosten](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#versandkosten)
+    * [Versandkosten](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shipping)
 * [Sprache](https://github.com/cmsimple-xh/xhshop/wiki/Sprache)
 * [Kategorien](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien)
 * [Artikel/Produkte](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten)
