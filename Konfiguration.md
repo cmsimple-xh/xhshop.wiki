@@ -3,8 +3,8 @@
 * [Den Shop konfigurieren](#den-shop-konfigurieren)
     * [Abschnitt: Shop](#abschnitt-shop)
     * [Abschnitt: Contact](#abschnitt-contact)
-    * [Abschnitt: Taxes](#abschnitt-taxes)
-    * [Abschnitt: Shipping](#abschnitt-shipping)
+    * [Abschnitt: Taxes](#abschnitt-taxes) (Steuern)
+    * [Abschnitt: Shipping](#abschnitt-shipping) (Versandkosten)
     * [Abschnitt: Categories](#abschnitt-categories)
 
 ***
