@@ -57,7 +57,7 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 
 ### Abschnitt: SHIPPING
 Hier geht es um die Versandkosten, an denen du deine Kunden beteiligen kannst &ndash; oder nicht.
-- `Charge for shipping` &ndash; Sollen im Shop Versandkosten berechnet werden? Voreinstellung `an`.
+- `Charge for shipping` &ndash; Voreinstellung `an`. Sollen im Shop Versandkosten berechnet werden?
 - `Forwarding expenses up to` &ndash; bestellt jemand ordentlich viel, kannst du vielleicht die Versandkosten auch _alleine_ übernehmen? Das könnte dir einen Vorteil gegenüber Mitbewerbern bringen. Lege hier fest, ab welchem bestellten Warenwert dem Kunden keine Versandkosten berechnet werden. Voreinstellung `50`. Der Wert bezieht sich auf die in deinem Shp eingestellte Währung. Eingabe mit Dezimalpunkt, falls nötig.
 - `Forwarding expenses` &ndash; Versandkosten-Staffelung: _-folgt-_
 
