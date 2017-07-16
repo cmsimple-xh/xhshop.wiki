@@ -4,6 +4,7 @@
     * [Abschnitt: Shop](#abschnitt-shop)
     * [Abschnitt: Contact](#abschnitt-contact)
     * [Abschnitt: Taxes](#abschnitt-taxes)
+    * [Abschnitt: Shipping](#abschnitt-shipping)
     * [Abschnitt: Categories](#abschnitt-categories)
 
 ***
@@ -51,6 +52,11 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Vat reduced` &ndash; Der aktuelle ermäßigte Steuersatz in Prozent. Nur Zahleneingabe, wenn nötig mit Dezimalpunkt. Voreinstellung: `7`
 - `Vat default full` &ndash; Wenn angehakt, wird der Standard-Steuersatz als Vorgabe für neue Artikel verwendet.
 - `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden.
+
+[top](#auf-dieser-seite)
+
+### Abschnitt: SHIPPING
+Versandkosten
 
 [top](#auf-dieser-seite)
 
