@@ -1,8 +1,12 @@
 #### Auf dieser Seite:
+* [Im Wiki suchen](#im-wiki-suchen)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
 * [Rechnungsvorlage für eigene Zwecke anpassen](#rechnungsvorlage-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
+## Im Wiki suchen
+Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wiki` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
+
 ## Nachlässe, Rabatte &hellip; und Mindestbestellwert
 Du solltest peinlich genau darauf achten, dass die Rechnungssumme **niemals negativ oder 0 (Null)** werden kann.
 Das wäre sehr ungünstig, denn **du** müsstest bezahlen.
