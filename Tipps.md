@@ -5,7 +5,7 @@
 
 ***
 ## Im Wiki suchen
-Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wiki` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
+Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wikis` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
 
 ## Nachlässe, Rabatte &hellip; und Mindestbestellwert
 Du solltest peinlich genau darauf achten, dass die Rechnungssumme **niemals negativ oder 0 (Null)** werden kann.
