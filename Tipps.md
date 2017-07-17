@@ -1,11 +1,20 @@
 #### Auf dieser Seite:
 * [Im Wiki suchen](#im-wiki-suchen)
+* [Fehler beim Mail-Versand](#fehler-beim-mail-versand)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
 * [Rechnungsvorlage für eigene Zwecke anpassen](#rechnungsvorlage-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
 ## Im Wiki suchen
 Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wikis` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
+
+[top](#auf-dieser-seite)
+
+## Fehler beim Mail-Versand
+Mitunter (hoffentlich selten) kann es vorkommen, dass der Mailversand nach einer Bestellung nicht funktioniert. Das könnte zum Beispiel passieren, wenn du vergessen hast in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact) deine E-Mail-Adresse einzutragen und du den Plugin-Systemcheck ignoriert hast. Es gibt aber auch noch andere Ursachen.<br>
+**Der Tipp dazu lautet:** Schaue von Zeit zu Zeit in das CMSimple_XH-Logfile um solche Fehler aufzuspüren. Das Logfile befindet sich in deiner CMSimple_XH-Installation im Ordner `cmsimple` und heißt `log.txt`.
+
+[top](#auf-dieser-seite)
 
 ## Nachlässe, Rabatte &hellip; und Mindestbestellwert
 Du solltest peinlich genau darauf achten, dass die Rechnungssumme **niemals negativ oder 0 (Null)** werden kann.
