@@ -3,6 +3,7 @@
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
 * [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
+* [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
 ## Im Wiki suchen
@@ -34,5 +35,10 @@ XH-Shop ersetzt bei der Rechnungsgenerierung nur die in %-Zeichen eingebetteten 
 In die Tabellenzeile mit den Platzhaltern `%pa%	| %pname% (%pvat%) | %pprice% | %psum%` werden vom Shop die bestellten Artikel eingetragen. Für jeden Artikel wird eine neue Zeile hinzugefügt.
 
 Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Exel) zu importieren. Wenn die Daten in einer Tabelle stehen, kannst du die Tabellenfelder markieren und in deine Datenbank ziehen. Bei Bedarf kannst du in `billtemplate.rtf` eine eigene Tabelle entwerfen, die alle von dir benötigten Daten enthält, indem du die `%Platzhalter%` in das passende Feld kopierst. Dabei die Schreibweise und Prozentzeichen nicht verändern.
+
+[top](#auf-dieser-seite)
+
+## CSV-Datei für eigene Zwecke anpassen
+
 
 [top](#auf-dieser-seite)
