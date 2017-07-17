@@ -2,7 +2,7 @@
 * [Im Wiki suchen](#im-wiki-suchen)
 * [Fehler beim Mail-Versand](#fehler-beim-mail-versand)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
-* [Rechnungsvorlage (RTF) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
+* [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
 ## Im Wiki suchen
@@ -24,7 +24,7 @@ Das heißt: Setze deinen Mindestbestellwert unbedingt höher an, als die Summe a
 
 [top](#auf-dieser-seite)
 
-## Rechnungsvorlage (RTF) für eigene Zwecke anpassen
+## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
 Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
 
 Die Rechnungsgestaltung ist in der Datei `billtemplate.rtf` (Rich Text Format) festgelegt, die im Ordner `xhshop/templates/frontend/confirmation_email/` liegt. Du kannst `billtemplate.rtf` beliebig umgestalten &ndash; Texte, Grafik oder Tabellen hinzufügen, formatieren, ändern oder löschen. Es ist sinnvoll, zu Beginn eine Sicherungskopie von `billtemplate.rtf` anzulegen. Das Ergebnis deiner  Änderungen in `billtemplate.rtf` siehst du nach einem Testkauf in der angehängten `bill.rtf`.
