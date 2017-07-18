@@ -1,7 +1,6 @@
 ## Kategorien bearbeiten
 
-> **Hinweis**
-> Dieser Menüpunkt ist nur verfügbar, wenn du unter [Konfiguration: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories) die Verwendung von Kategorien eingeschaltet hast.
+> **Hinweis:** Dieser Menüpunkt ist nur verfügbar, wenn du unter [Konfiguration: Categories](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories) die Verwendung von Kategorien eingeschaltet hast.
 
 Du kannst im XH-Shop deine Artikel (Waren, Produkte) bestimmten Gruppen (Kategorien) zuordnen. Ein Artikel kann auch _mehreren_ Kategorien zugeordnet werden. Natürlich müssen diese Kategorien **vorher** erst einmal angelegt werden. Das tust du hier.
 
