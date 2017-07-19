@@ -1,3 +1,8 @@
+#### Auf dieser Seite:
+* [Die Shop-Übersicht](#die-shop-%C3%9Cbersicht)
+
+***
+
 Im **XH-Shop** gibt es zwei Wege, um Artikel zu bearbeiten.
 1. Klick im Admin-Vorschaumodus auf `Shop` (deine Shop-Seite im Seitenmenü).
 2. `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Shop-Übersicht`
