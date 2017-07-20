@@ -18,7 +18,7 @@ Also, was tun? Bist du **online** auf deinem Server, solltest du den Shop &ndash
 
 Alle, die sowieso lokal arbeiten, können diesen eben beschriebenen Schritt überspringen. Wir wollten ja nun endlich mal sehen, wie der Shop aussieht. Das können wir tun, indem wir den Shop veröffentlichen. Gleich am Beginn des nächsten Kapitels steht, wie das geht.
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## Den Shop konfigurieren
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Konfiguration`
@@ -39,7 +39,7 @@ Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kei
     - **`RTF`** (_Rich Text Format_): Wählst du dieses Format, dann erhältst du (als Shop-Betreiber) einen Mail-Anhang, der weitgehend einer Rechnung oder einem Lieferschein entspricht. Wie du beeinflussen kannst, was und in welcher Form diese Datei enthält, wird [hier beschrieben](https://github.com/cmsimple-xh/xhshop/wiki/Tipps#rechnungsvorlage-f%C3%BCr-eigene-zwecke-anpassen). Da das RTF-Format einige Probleme aufweist und nicht sonderlich flexibel für eine Datenübernahme in andere Programme ist, wurde ein zweites Datenformat eingeführt.
     - **`CSV`** (_Comma-separated values_ oder _Character-separated values_) Dieser Mail-Anhang ist vor allem dazu gedacht, Daten in andere Programme zu übernehmen. Enthalten sind so ziemlich alle Daten, die während eines Bestellvorgangs erfasst wurden. Der einfachste Weg ist, den CSV-Mail-Anhang direkt in einer Tabellenkalkulation (Excel, Calc oder Ähnliches) zu öffnen. Von dort können die Zelleninhalte leicht per Copy&Paste in andere Programme übertragen werden. Die meisten Buchhaltungs- oder Warenwirtschaftssysteme haben aber auch einen CSV-Import-Filter, mit dem ein Direktimport noch komfortabler ist. Es ist ein Leichtes, die Vorlage für den Versand dieser Datei zu verändern und an deine speziellen Bedürfnisse/ dein Weiterverarbeitungsprogramm anzupassen. Wie? Das kannst du [hier](https://github.com/cmsimple-xh/xhshop/wiki/Tipps#csv-datei-f%C3%BCr-eigene-zwecke-anpassen) erfahren.
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ### Abschnitt: CONTACT
 Deine und die Kontaktdaten deines Shops werden hier festgelegt.
@@ -47,7 +47,7 @@ Deine und die Kontaktdaten deines Shops werden hier festgelegt.
 - `Company name` &ndash; Natürlich trägst du hier den Shop-Namen oder den Namen deiner Firma ein.
 - `Name` &ndash; Sieht unscheinbar aus , ist aber auch wichtig. Hier kommt dein Name hin. Dieser Name wird zum Beispiel als Unterschrift für die Bestätigungsmail an den Kunden verwendet. Es könnte also auch dort stehen "XYZ-Shop-Team".
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ### Abschnitt: TAXES
 In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
@@ -56,7 +56,7 @@ In diesem Abschnitt werden die aktuell gültigen Steuersätze angegeben.
 - `Vat default full` &ndash; Wenn angehakt, wird der Standard-Steuersatz als Vorgabe für neue Artikel verwendet.
 - `Dont deal with taxes` &ndash; Wenn angehakt, wird für deine verkauften Artikel keine MwSt. berechnet/ausgewiesen. In Deutschland trifft das für Kleinunternehmer nach §19 UStG. zu. Es wird in diesem Fall ein Hinweistext unter die Zusammenfassung einer Bestellung (Step 3) und in der Bestätigungsmail angezeigt. Dieser Text kann in der Sprach-Konfiguration unter `Taxes dont deal with taxes` geändert werden.
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ### Abschnitt: SHIPPING
 Hier geht es um die Versandkosten, an denen du deine Kunden beteiligen kannst &ndash; oder nicht.
@@ -64,11 +64,11 @@ Hier geht es um die Versandkosten, an denen du deine Kunden beteiligen kannst &n
 - `Forwarding expenses up to` &ndash; bestellt jemand ordentlich viel, kannst du vielleicht die Versandkosten auch _alleine_ übernehmen? Das könnte dir einen Vorteil gegenüber Mitbewerbern bringen. Lege hier fest, ab welchem bestellten Warenwert dem Kunden keine Versandkosten berechnet werden. Voreinstellung `50`. Der Wert bezieht sich auf die in deinem Shop eingestellte Währung. Eingabe mit Dezimalpunkt, falls nötig.
 - `Forwarding expenses` &ndash; Versandkosten-Staffelung: _-folgt-_
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ### Abschnitt: CATEGORIES
 Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) beschrieben.
 - `Use categories` &ndash; Entscheide, ob du in deinem Shop Kategorien verwenden willst. Voreinstellung ist `an`. Wenn du auf Kategorien verzichten möchtest, dann entferne hier den Haken. Es stehen daraufhin keine Kategorieoptionen mehr zur Verfügung &ndash; weder im Plugin-Menü noch bei der Artikel-Bearbeitung.
 - `Allow show all` &ndash; Soll `Alle Artikel` in der Kategorieauswahl angezeigt werden?<br>Standard: `an`.
 
-[top](#auf-dieser-seite)
+[top](#)
