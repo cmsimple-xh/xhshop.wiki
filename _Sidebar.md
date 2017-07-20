@@ -6,7 +6,7 @@
     * [Versandkosten](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shipping)
 * [Sprache](https://github.com/cmsimple-xh/xhshop/wiki/Sprache)
 * [Kategorien](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien)
-* [Artikel/Produkte](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten)
+* [Artikel bearbeiten](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten)
 * [Templates](https://github.com/cmsimple-xh/xhshop/wiki/Templates)
 * [Tipps](https://github.com/cmsimple-xh/xhshop/wiki/Tipps)
 * [xhshop vs. wellrad](https://github.com/cmsimple-xh/xhshop/wiki/xhshop-vs.-wellrad)
