@@ -1,4 +1,5 @@
 #### Auf dieser Seite:
+* [Online-Shopping ist gefährlich](#online-shopping-ist-gef%C3%A4hrlich)
 * [Im Wiki suchen](#im-wiki-suchen)
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
@@ -6,6 +7,11 @@
 * [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
+## Online-Shopping ist gefährlich
+Das ist natürlich Quatsch. Diese provokative Überschrift soll dich aber daran erinnern, dass das Betreiben eines Online-Shops allgemein strengen Regeln unterliegt. In der Europäischen Union und speziell in Deutschland, gibt es eine Unzahl an Regularien, die vor allem dem Käuferschutz, dem Datenschutz &ndash; aber auch dem Schutz des Verkäufers dienen. Es ist bestimmt eine gute Idee, wenn du dich **vor Eröffnung** deines Shops auf den neuesten Stand diesbezüglich bringst. Außerdem solltest du dich ständig über eventuelle neue Regelungen informieren. Bei der Ausarbeitung deiner Allgemeinen Geschäftsbedingungen wäre eine professionelle Rechtsberatung bestimmt kein Fehler.
+
+[top](#)
+
 ## Im Wiki suchen
 Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wikis` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
 
