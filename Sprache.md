@@ -9,7 +9,7 @@ Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprach
 
 - `Shop page` &ndash; Das ist die Startseite deines Shops. Voreinstellung: `?Shop`
     - Beispiele: französisch `?Boutique`, russisch `?Магазин` &hellip;
-- `Cos page` &ndash; Link zur AGB-Seite. Voreinstellung: `?Shop/AGB`
+- `Gtc page` &ndash; Link zur AGB-Seite. Voreinstellung: `?Shop/AGB`
 - `Shippingcosts page` &ndash; Link zur Seite Versandkosten. _-noch nicht implementiert-_
 - `Decimal separator` &ndash; Das Zeichen, mit dem Dezimalstellen abgetrennt werden. Das wird in verschiedenen Ländern sehr unterschiedlich gehandhabt. Voreinstellung: `,` (Komma).
 - `Thousands separator` &ndash; Das Zeichen, mit dem Tausenderstellen markiert werden. Voreinstellung: `.` (Punkt)
