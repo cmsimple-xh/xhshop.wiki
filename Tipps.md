@@ -9,13 +9,13 @@
 ## Im Wiki suchen
 Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wikis` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## Fehler beim Mail-Versand aufspüren
 Mitunter (hoffentlich selten) kann es vorkommen, dass der Mailversand nach einer Bestellung nicht funktioniert. Das könnte zum Beispiel passieren, wenn du vergessen hast in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact) deine E-Mail-Adresse (`Order email`) einzutragen und du den Plugin-Systemcheck ignoriert hast. Es gibt aber auch noch andere Ursachen.<br>
 **Der Tipp dazu lautet:** Schaue von Zeit zu Zeit in das CMSimple_XH-Logfile um solche Fehler aufzuspüren. Das Logfile befindet sich in deiner CMSimple_XH-Installation im Ordner `cmsimple` und heißt `log.txt`. Du kannst das Logfile auch per `Adminmenü ⇒ Einstellungen ⇒ Log-Datei` einsehen.
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## Nachlässe, Rabatte &hellip; und Mindestbestellwert
 Du solltest peinlich genau darauf achten, dass die Rechnungssumme **niemals negativ oder 0 (Null)** werden kann.
@@ -23,7 +23,7 @@ Das wäre sehr ungünstig, denn **du** müsstest bezahlen.
 
 Das heißt: Setze deinen Mindestbestellwert unbedingt höher an, als die Summe aller gewährten Nachlässe. Oder: Sorge dafür, dass der billigste Artikel immer noch teurer ist als alle möglichen Nachlässe zusammen.
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
 Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
@@ -36,9 +36,9 @@ In die Tabellenzeile mit den Platzhaltern `%pa%	| %pname% (%pvat%) | %pprice% | 
 
 Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Excel) zu importieren. Wenn die Daten in einer Tabelle stehen, kannst du die Tabellenfelder markieren und in deine Datenbank ziehen. Bei Bedarf kannst du in `billtemplate.rtf` eine eigene Tabelle entwerfen, die alle von dir benötigten Daten enthält, indem du die `%Platzhalter%` in das passende Feld kopierst. Dabei die Schreibweise und Prozentzeichen nicht verändern!
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## CSV-Datei für eigene Zwecke anpassen
 
 
-[top](#auf-dieser-seite)
+[top](#)
