@@ -19,7 +19,7 @@ Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suc
 
 ## Fehler beim Mail-Versand aufspüren
 Mitunter (hoffentlich selten) kann es vorkommen, dass der Mailversand nach einer Bestellung nicht funktioniert. Das könnte zum Beispiel passieren, wenn du vergessen hast in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-contact) deine E-Mail-Adresse (`Order email`) einzutragen und du den Plugin-Systemcheck ignoriert hast. Es gibt aber auch noch andere Ursachen.<br>
-**Der Tipp dazu lautet:** Schaue von Zeit zu Zeit in das CMSimple_XH-Logfile um solche Fehler aufzuspüren. Das Logfile befindet sich in deiner CMSimple_XH-Installation im Ordner `cmsimple` und heißt `log.txt`. Du kannst das Logfile auch per `Adminmenü ⇒ Einstellungen ⇒ Log-Datei` einsehen.
+**Der Tipp dazu lautet:** Schaue von Zeit zu Zeit in das CMSimple_XH-Logfile um solche Fehler aufzuspüren. Das Logfile findest du unter `Adminmenü ⇒ Einstellungen ⇒ Log-Datei`. Die betreffenden Einträge erkennst du an den Textbestandteilen `xhshop` und `mail`.
 
 [top](#)
 
