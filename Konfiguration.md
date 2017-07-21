@@ -76,6 +76,10 @@ Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführ
 [top](#)
 
 ## System-Prüfung durchführen
+Eigentlich solltest du die Plugin-eigene System-Prüfung nach jeder Änderung am Shop durchführen. Hier, nach der grundlegenden Shop-Konfiguration, ist das besonders wichtig.
 
+`Adminmenü ⇒ Plugins ⇒ xhshop`<br>
+oder<br>
+`Adminmenü ⇒ Plugins ⇒ xhshop ⇒ About`
 
 [top](#)
