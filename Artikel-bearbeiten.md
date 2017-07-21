@@ -1,6 +1,7 @@
 #### Auf dieser Seite:
 * [Die Shop-Übersicht](#die-shop-%C3%9Cbersicht)
-    * [Artikel bearbeiten](#artikel-bearbeiten)
+* [Artikel bearbeiten](#artikel-bearbeiten)
+* [Neuen Artikel anlegen]
 
 ***
 
@@ -29,7 +30,7 @@ Mit `Artikel bearbeiten` gelangst du zu den Detail-Informationen und -Einstellun
 
 [top](#)
 
-### Artikel bearbeiten
+## Artikel bearbeiten
 * `Bezeichnung:` &ndash; Das ist der Name/ die Bezeichnung des Artikels.
 * `verfügbare Varianten:` &ndash; **Der XH-Shop** bietet eine sehr eingeschränkte Möglichkeit Varianten eines Artikels anzubieten. Die Einschränkungen beziehen sich darauf, dass alle Varianten nur **zum gleichen Preis** und in **gleicher Versandeinheit** angeboten werden können. Willst du zum Beispiel ein T-Shirt in drei verschiedenen Farben (rot, grün und blau) anbieten, dann trägst du hier die Variantenbezeichnungen ein &ndash; durch Semikolon `;` getrennt.
 Also: `rot;grün;blau`. Der erste Artikel in dieser Aufzählung wird auch der vor-ausgewählte in der Variantenauswahl sein.
