@@ -10,12 +10,13 @@ Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprach
 - `Shop page` &ndash; Das ist die Startseite deines Shops. Voreinstellung: `?Shop`
     - Beispiele: französisch `?Boutique`, russisch `?Магазин` &hellip;
 - `Gtc page` &ndash; (GTC = _General Terms & Conditions_) Link zur AGB-Seite. Voreinstellung: `?Shop/AGB`
-- `Shippingcosts page` &ndash; Link zur Seite Versandkosten. Voreinstellung: `?Shop/Versandkosten`
+- `Shipping costs page` &ndash; Link zur Seite Versandkosten. Voreinstellung: `?Shop/Versandkosten`
 - `Decimal separator` &ndash; Das Zeichen, mit dem Dezimalstellen abgetrennt werden. Das wird in verschiedenen Ländern sehr unterschiedlich gehandhabt. Voreinstellung: `,` (Komma).
 - `Thousands separator` &ndash; Das Zeichen, mit dem Tausenderstellen markiert werden. Voreinstellung: `.` (Punkt)
     - Beispiele: Deutschland 1.234.567,00 | USA 1,234,567.00 | Schweiz 1'234'567.00
 - `Shipping unit` &ndash; Voreinstellung `kg`. Die Versandeinheit deiner Shop-Artikel. Wenn du also Artikel als Stück verkaufst, dann trägst du hier in Deutsch `Stück` ein &ndash; entsprechend in Englisch `Piece`. Soweit klar. Ein Stück ist ein Stück ist ein Piece. Das Gleiche bei _Flaschen_: engl. _Bottle_, franz. _Bouteille_ usw.<br>
 Es gibt aber einen kleinen Stolperstein: Angenommen, du verwendest für Deutsch und andere europäische Sprachen die Einheit `kg`. Willst du nun zum Beispiel auf dem amerikanischen Markt aktiv werden, kommst du vielleicht auf die Idee: Aha, die Amis rechnen doch immer mit Pfund und solchen Sachen. Da nehme ich als Einheit `lb` oder `pd`. Das solltest du nicht tun. Ein Kilogramm ist immer und überall 1000g &ndash; aber nicht gleich ein Pfund (lb)! Also: Entweder in allen Sprachen Kilogramm **oder** Pfund. Spätestens bei den Versandkosten käme es sonst zu Differenzen `kg ≠ lb`.
+- `Shipping countries` &ndash; _folgt_
 - `Bill dateformat` &ndash; Das Datums-Format, wie es auf der Rechnung in `bill.rtf` erscheinen soll (siehe dazu auch [Bill format](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop)). Wähle hier ein Format, wie es in dem jeweiligen Land/ der Sprache üblich ist. Voreinstellung: `d.m.Y`
     - (Hilfe zu [Datumsformaten](http://php.net/manual/de/function.date.php#refsect1-function.date-parameters))
 - `Email attachment` &ndash; Der Name einer Datei, die der Bestätigungs-Mail an den Kunden anghängt werden kann. Das könnte zum Beispiel ein PDF mit deinen AGB oder auch andere Informationen sein. Die zu verschickende Datei muss im Ordner `xhshop/templates/frontend/confirmation_email/` vorhanden sein. Es können hier also sprachabhängige Dateien angehängt werden. Voreinstellung `leer` (kein Eintrag).
