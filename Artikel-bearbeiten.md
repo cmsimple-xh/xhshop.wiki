@@ -22,5 +22,8 @@ Im dritten Bereich findest du zwei Symbole (Icons): `Artikel bearbeiten` und `Ar
 
 Mit `Artikel löschen` entfernst du einen Artikel &ndash;  mit Rückfrage &ndash; **vollständig und unwiederruflich** aus deinem Shop.
 
+Mit `Artikel bearbeiten` gelangst du zu den Deatilinformationen und -einstellungen des Artikels. Das besprechen wir jetzt.
+
+### Artikel bearbeiten
 
 [top](#)
