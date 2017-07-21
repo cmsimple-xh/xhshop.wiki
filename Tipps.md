@@ -1,6 +1,7 @@
 #### Auf dieser Seite:
 * [Online-Shopping ist gefährlich](#online-shopping-ist-gef%C3%A4hrlich)
 * [Im Wiki suchen](#im-wiki-suchen)
+* [hi_Fancybox](#hi_fancybox--gr%C3%B6%C3%9Fere-bilder-bei-klick)
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
 * [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
@@ -18,9 +19,9 @@ Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suc
 [top](#)
 
 ## hi_fancybox &ndash; Größere Bilder bei Klick
-Wenn du bei einem Artikel [`Vorschaubild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) und [`Bild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) festgelegt hast, wird auf den Detailseiten zunächst die Vorschau-Version angezeigt. Bei Klick darauf öffnet zeigt der Browser dann die größere Version an. Man muss dann den zurück-Button des Browsers bemühen, um zum Shop zurückzukehren.
+Wenn du bei einem Artikel [`Vorschaubild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) und [`Bild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) festgelegt hast, wird auf den Detailseiten zunächst die Vorschau-Version angezeigt. Bei Klick darauf zeigt der Browser die größere Version an. Man muss dann den zurück-Button des Browsers bemühen, um zum Shop zurückzukehren.
 
-Das geht besser: Installiere dir das Plugin [hi_fancybox](http://cmsimple.holgerirmler.de/?Plugins:FancyBox_f%26uuml%3Br_CMSimple:Download). Behalte die dort standardmäßig festgelegten Klassen `zoom`, `zoom_g` und `zoom_i` bei. **XH-Shop** ist darauf vorbereitet und wird ab sofort die Groß-Ansichten der Bilder auf den Detailseiten schön animiert in der Fancybox darstellen. Außerdem werden die AGB in Schritt 2 einer Bestellung sowie die Versandkostenseite bei den Links: `zzgl. Versandkosten` ebenfalls in einer Fancybox angezeigt.
+**Das geht besser:** Installiere dir das Plugin [hi_fancybox](http://cmsimple.holgerirmler.de/?Plugins:FancyBox_f%26uuml%3Br_CMSimple:Download). Behalte die dort standardmäßig festgelegten Klassen `zoom`, `zoom_g` und `zoom_i` bei. **XH-Shop** ist darauf vorbereitet und wird ab sofort die Groß-Ansichten der Bilder auf den Detailseiten schön animiert in der Fancybox darstellen. Außerdem werden die AGB in Schritt 2 einer Bestellung sowie die Versandkostenseite bei den Links: `zzgl. Versandkosten` ebenfalls in einer Fancybox angezeigt.
 
 [top](#)
 
