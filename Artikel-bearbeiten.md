@@ -18,7 +18,7 @@ Jeder Artikel befindet sich in einer Zeile. Die einzelnen Zeilen sind zur besser
 2. Artikelbezeichnung mit Einzelpreis und weiteren Informationen.
 3. Bearbeitungsoptionen zum Artikel.
 
-Im dritten Bereich findest du zwei Symbole (Icons): `Artikel bearbeiten` und `Artikel löschen (x)`.
+Im dritten Bereich findest du zwei Symbole (Icons): `Artikel bearbeiten` und `Artikel löschen`.
 
 Mit `Artikel löschen` entfernst du einen Artikel &ndash;  mit Rückfrage &ndash; **vollständig und unwiederruflich** aus deinem Shop.
 
