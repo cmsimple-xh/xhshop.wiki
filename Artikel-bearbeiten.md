@@ -11,7 +11,16 @@ oder
 Der Unterschied liegt darin, dass du bei **1.** permanent zwischen `Shop bearbeiten` und `Shop-Vorschau` umschalten kannst. Bei **2.** hast du die schnelle Shop-Vorschau nicht zur Verfügung, dafür aber sämtliche anderen Plugin-Optionen. In beiden Fällen landest du aber zunächst auf der Shop-Übersicht.
 
 ## Die Shop-Übersicht
-Die Shop-Übersicht ist eine Liste aller im Shop vorhandenen Artikel. Die angezeigte Reihenfolge repräsentiert genau diejenige, die auch der Besucher deines Shops zu sehen bekommt. Mit den Pfeilen (vor jedem Artikel) kannst du diese Reihenfolge ändern.
+Die Shop-Übersicht ist eine Liste aller im Shop vorhandenen Artikel. Die angezeigte Reihenfolge repräsentiert genau diejenige, die auch der Besucher deines Shops zu sehen bekommt. Falls du schon sehr viele Artikel im Shop hast, kannst du mit der Kategorieauswahl (oben) die Anzeige eingrenzen. 
+
+Jeder Artikel befindet sich in einer Zeile. Die einzelnen Zeilen sind zur besseren optischen Unterscheidbarkeit abwechselnd unterschiedlich gefärbt. Eine Artikel-Zeile unterteilt sich in drei Bereiche:
+1. Verschiebe-Pfeile, um die Position in der Liste zu verändern.
+2. Artikelbezeichnung mit Einzelpreis und weiteren Informationen.
+3. Bearbeitungsoptionen zum Artikel.
+
+Im dritten Bereich findest du zwei Symbole (Icons): `Artikel bearbeiten` und `Artikel löschen (x)`.
+
+Mit `Artikel löschen` entfernst du einen Artikel &ndash;  mit Rückfrage &ndash; **vollständig und unwiederruflich** aus deinem Shop.
 
 
 [top](#)
