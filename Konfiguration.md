@@ -6,6 +6,7 @@
     * [Abschnitt: Taxes](#abschnitt-taxes) (Steuern)
     * [Abschnitt: Shipping](#abschnitt-shipping) (Versandkosten)
     * [Abschnitt: Categories](#abschnitt-categories)
+* [System-Prüfung durchführen](#system-pr%C3%BCfung-durchf%C3%BChren)
 
 ***
 
@@ -71,5 +72,10 @@ Hier geht es um die Versandkosten, an denen du deine Kunden beteiligen kannst &n
 Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) beschrieben.
 - `Use categories` &ndash; Entscheide, ob du in deinem Shop Kategorien verwenden willst. Voreinstellung ist `an`. Wenn du auf Kategorien verzichten möchtest, dann entferne hier den Haken. Es stehen daraufhin keine Kategorieoptionen mehr zur Verfügung &ndash; weder im Plugin-Menü noch bei der Artikel-Bearbeitung.
 - `Allow show all` &ndash; Soll `Alle Artikel` in der Kategorieauswahl angezeigt werden?<br>Standard: `an`.
+
+[top](#)
+
+## System-Prüfung durchführen
+
 
 [top](#)
