@@ -82,4 +82,6 @@ Eigentlich solltest du die Plugin-eigene System-Prüfung nach jeder Änderung am
 oder<br>
 `Adminmenü ⇒ Plugins ⇒ xhshop ⇒ About`
 
+Diese Prüfung kann dich auf einige Probleme hinweisen, die im Zusammenhang mit der Shop-Konfiguration entstehen _könnten_. Umfangreiche Tests vor der Shop-Veröffentlichung durch dich selbst, kann sie aber nicht ersetzen. 
+
 [top](#)
