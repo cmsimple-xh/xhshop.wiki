@@ -11,4 +11,3 @@
 * [Tipps](https://github.com/cmsimple-xh/xhshop/wiki/Tipps)
 * [xhshop vs. wellrad](https://github.com/cmsimple-xh/xhshop/wiki/xhshop-vs.-wellrad)
 * [Bekannte Probleme](https://github.com/cmsimple-xh/xhshop/wiki/Bekannte-Probleme)
-* [Index](https://github.com/cmsimple-xh/xhshop/wiki/Index)
