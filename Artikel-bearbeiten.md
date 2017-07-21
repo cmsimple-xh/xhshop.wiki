@@ -1,5 +1,6 @@
 #### Auf dieser Seite:
 * [Die Shop-Übersicht](#die-shop-%C3%9Cbersicht)
+    * [Artikel bearbeiten](#artikel-bearbeiten)
 
 ***
 
