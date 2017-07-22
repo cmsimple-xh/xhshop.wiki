@@ -46,7 +46,7 @@ Das heißt: Setze deinen Mindestbestellwert unbedingt höher an, als die Summe a
 [top](#)
 
 ## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
-> **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = RTF` gewählt hast.
+> **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = rtf` gewählt hast.
 
 Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
 
@@ -61,7 +61,7 @@ Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kund
 [top](#)
 
 ## CSV-Datei für eigene Zwecke anpassen
-> **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = RTF` gewählt hast.
+> **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = csv` gewählt hast.
 
 
 [top](#)
