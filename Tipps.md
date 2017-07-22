@@ -1,6 +1,7 @@
 #### Auf dieser Seite:
-* [Online-Shopping ist gefährlich](#online-shopping-ist-gef%C3%A4hrlich)
 * [Im Wiki suchen](#im-wiki-suchen)
+* [Online-Shopping ist gefährlich](#online-shopping-ist-gef%C3%A4hrlich)
+* [Datenschutz](#datenschutz-cookies--co]
 * [hi_Fancybox](#hi_fancybox--gr%C3%B6%C3%9Fere-bilder-bei-klick)
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
@@ -8,15 +9,18 @@
 * [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
+## Im Wiki suchen
+Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wikis` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
+
+[top](#)
+
 ## Online-Shopping ist gefährlich
 Das ist natürlich Quatsch. Diese provokative Überschrift soll dich aber daran erinnern, dass das Betreiben eines Online-Shops allgemein strengen Regeln unterliegt. In der Europäischen Union und speziell in Deutschland, gibt es eine Unzahl an Regularien, die vor allem dem Käuferschutz, dem Datenschutz &ndash; aber auch dem Schutz des Verkäufers dienen. Es ist bestimmt eine gute Idee, wenn du dich **vor Eröffnung** deines Shops auf den neuesten Stand diesbezüglich bringst. Außerdem solltest du dich ständig über eventuelle neue Regelungen informieren. Bei der Ausarbeitung deiner Allgemeinen Geschäftsbedingungen wäre eine professionelle Rechtsberatung bestimmt kein Fehler.
 
 [top](#)
 
-## Im Wiki suchen
-Am oberen Bildschirmrand befindet sich ein Such-Eingabefeld. Gib dort deinen Suchbegriff ein und drücke `Enter`. Auf der Treffer-Seite wählst du oben `Wikis` &ndash; voilà, die Fundstellen im Wiki werden angezeigt.
-
-[top](#)
+## Datenschutz, Cookies & Co
+Vielleicht ist es für die Ausarbeitung deiner Datenschutzerklärung wichtig: Alle während eines Bestellvorgangs erfassten Daten werden in einem Session-Cookie gespeichert. Beim Kauf-Abschluss werden diese Daten gelöscht. Beim Schließen des Browsers (oder beim Löschen der History) erlischt das Session-Cookie komplett. Die Daten existieren allerdings weiterhin in den erzeugten E-Mails. Außerdem wird die erfasste E-Mail-Adresse des Bestellers in das CMS-Logfile geschrieben. Das sind die technischen Hintergründe. Wie du mit den Daten in den Mails und im Lofile umgehst, ist deine Sache. Das solltest du vielleicht in deiner Datenschutzerklärung bzw. deinen AGB offenlegen.
 
 ## hi_fancybox &ndash; Größere Bilder bei Klick
 Wenn du bei einem Artikel [`Vorschaubild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) und [`Bild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) festgelegt hast, wird auf den Detailseiten zunächst die Vorschau-Version angezeigt. Bei Klick darauf zeigt der Browser die größere Version an. Man muss dann den zurück-Button des Browsers bemühen, um zum Shop zurückzukehren.
