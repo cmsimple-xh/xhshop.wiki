@@ -22,6 +22,8 @@ Das ist natürlich Quatsch. Diese provokative Überschrift soll dich aber daran 
 ## Datenschutz, Cookies & Co
 Vielleicht ist es für die Ausarbeitung deiner Datenschutzerklärung wichtig: Alle während eines Bestellvorgangs erfassten Daten werden in einem Session-Cookie gespeichert. Beim Kauf-Abschluss werden diese Daten gelöscht. Beim Schließen des Browsers (oder beim Löschen der History) erlischt das Session-Cookie komplett. Die Daten existieren allerdings weiterhin in den erzeugten E-Mails. Außerdem wird die erfasste E-Mail-Adresse des Bestellers in das CMS-Logfile geschrieben. Das sind die technischen Hintergründe. Wie du mit den Daten in den Mails und im Lofile umgehst, ist deine Sache. Das solltest du vielleicht in deiner Datenschutzerklärung bzw. deinen AGB offenlegen.
 
+[top](#)
+
 ## hi_fancybox &ndash; Größere Bilder bei Klick
 Wenn du bei einem Artikel [`Vorschaubild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) und [`Bild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) festgelegt hast, wird auf den Detailseiten zunächst die Vorschau-Version angezeigt. Bei Klick darauf zeigt der Browser die größere Version an. Man muss dann den zurück-Button des Browsers bemühen, um zum Shop zurückzukehren.
 
