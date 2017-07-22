@@ -32,7 +32,7 @@ Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unt
 ### Abschnitt: SHOP
 Hier werden allgemeine Shop-Einstellungen vorgenommen.
 - `Published` &ndash; Wie eben beschrieben. `Haken an` bedeutet, dass der Shop veröffentlicht ist. `Haken aus` versetzt den Shop in den Wartungsmodus. Die Besucher erhalten einen entsprechenden Hinweis, sehen aber keine Artikel und können nichts bestellen.
-- `Minimum order` &ndash; Hier legst du fest, ab welchem Mindestbestellwert du Bestellungen entgegennimmst. Der Mindestbestellwert setzt sich zusammen aus [Warenwert plus Versandkosten].
+- `Minimum order` &ndash; Hier legst du fest, ab welchem Mindestbestellwert du Bestellungen entgegennimmst. Der Mindestbestellwert entspricht dem Warenwert (Summe) der bestellten Artikel.
 Eingabe: Zahl mit Dezimalpunkt (Beispiel: 20.00). "Leer" oder "0" bedeutet **kein** Mindestbestellwert.
 - `Default currency` und `Currency code` &ndash; Achtung! Diese beiden Werte müssen zueinander passen. Im ersten Feld gibst du das Währungssymbol für deinen Shop ein (€, $, £, ¥&nbsp;&hellip;) &ndash; im zweiten muss der dazu passende Währungscode nach ISO 4217 stehen (EUR, USD, GBP, JPY&nbsp;&hellip;). Der 3-stellige Code wird z.B. für die PayPal-Abwicklung benötigt.
 - `Image folder` &ndash; Ein Ordner relativ zum Bilderordner von CMSimple_XH, in dem die Artikel-Bilder gespeichert werden. Leer lassen, um den Bilderordner selbst zu verwenden. Standard: `shop/`
