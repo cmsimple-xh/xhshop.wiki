@@ -63,5 +63,21 @@ Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kund
 ## CSV-Datei für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = csv` gewählt hast.
 
+**CSV** (_Comma-separated values_ oder _Character-separated values_) Dieser Mail-Anhang ist vor allem dazu gedacht, Daten in andere Programme zu übernehmen. Enthalten sind so ziemlich alle Daten, die während eines Bestellvorgangs erfasst wurden. Der einfachste Weg ist, den CSV-Mail-Anhang direkt in einer Tabellenkalkulation (Excel, Calc oder Ähnliches) zu öffnen. Von dort können die Zelleninhalte leicht per Copy&Paste in andere Programme übertragen werden. Die meisten Buchhaltungs- oder Warenwirtschaftssysteme haben aber auch einen CSV-Import-Filter, mit dem ein Direktimport noch komfortabler ist. Es ist ein Leichtes, die Vorlage für den Versand dieser Datei zu verändern und an deine speziellen Bedürfnisse/ dein Weiterverarbeitungsprogramm anzupassen.
+
+Die Vorlage für den CSV-Dateianhang heißt `billtemplate.csv` und befindet sich im Ordner `xhshop\templates\frontend\confirmation_email\`. Es handelt sich um eine Textdatei in einem bestimmten Format mit einer bestimmten Kodierung.
+Deshalb solltest du zum Bearbeiten unbedingt einen Editor verwenden, der mit verschiedenen Kodierungen umgehen kann (Tipp: notepad++).
+
+Die mit dem Shop ausgelieferte Vorlage hat die Kodierung `utf-8 (with BOM)`. Der Grund dafür ist simpel: Der Mail-Anhang lässt sich dadurch ohne weitere Konvertierung direkt in Excel (ab Version 2010) öffnen.
+
+Es steht dir völlig frei diese Vorlagendatei beliebig zu ändern. Du kannst die Kodierung auch ändern, falls du ein anderes Format für den Import in ein anderes Programm benötigst.
+
+Die verfügbaren Platzhalter findest du in der Datei `xhshop\classes\FrontEndController.php` ab folgender Zeile:
+```php
+$replacements = array( ...
+```
+
+
+
 
 [top](#)
