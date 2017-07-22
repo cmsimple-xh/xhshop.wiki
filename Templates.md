@@ -5,6 +5,7 @@
     * [Die Kategorie-Auswahl](https://github.com/cmsimple-xh/xhshop/wiki/Templates#die-kategorie-auswahl)
         * [Alternatives Kategorie-Menü auf allen CMS-Seiten](#ein-alternatives-kategorie-men%C3%BC-auf-allen-cms-seiten)
         * [Alternatives Kategorie-Menü nur auf der Shop-Seite](#ein-alternatives-kategorie-men%C3%BC-nur-auf-der-shop-seite)
+* [Template-Designer](#template-designer)
 
 ***
 
@@ -14,7 +15,7 @@ Die html-Ausgabe des XH-Shops wird komplett über Templates gesteuert. Diese sin
 
 Wenn du lieber die Originaldateien nicht verändern möchtest – und das solltest du wirklich nur mit äußerster Vorsicht tun –, dann kopiere einfach die gewünschten Dateien (zum Beispiel für das Frontend) in den Ordner `xhshop/theme/frontend/`. Mit diesen Dateien kannst du gefahrlos experimentieren. Der XH-Shop wird bei jedem Aufruf schauen, ob Dateien in diesem Ordner vorhanden sind. Falls ja, wird er diese Dateien vorrangig für die Ausgabe verwenden. Ist etwas schief gegangen, kannst du deine veränderten Dateien umbenennen oder entfernen – der XH-Shop wird dann wieder die Original-Dateien verwenden. Das ist doch beruhigend &ndash; oder?
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## Der Warenkorb-Button
 Werden Waren in den Warenkorb gelegt, erscheint auf allen CMS-Seiten oberhalb des Seiteninhalts, ein Button mit der Anzahl der bereits bestellten Artikel. Der Button ist ein Link direkt zum Warenkorb.
@@ -40,7 +41,7 @@ if (!strpos(file_get_contents($pth['file']['template']), '$xhsCartPreview')) {
 }
 ```
 
-[top](#auf-dieser-seite)
+[top](#)
 
 ## Die Kategorie-Auswahl
 > Dieses Kaptitel musst du nur lesen, wenn du deine Artikel _Gruppen zugehörig_ &ndash; das heißt in Kategorien &ndash; anbieten willst und eine alternative Kategorieauswahl wünschst. Wie man Kategorien anlegt und verwaltet, wird [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) besprochen.
@@ -66,5 +67,9 @@ Verfahre genau so, wie oben beschrieben. Nur der einzufügende Code sieht anders
 ?>
 ```
 
-[top](#auf-dieser-seite)
+[top](#)
 
+## Template-Designer
+Mit den obigen Erläuterungen dürfte es ein Leichtes sein, einen völlig anders aussehenden Shop zu gestalten. Auch das Zusammenspiel mit einem eigens für einen Shop gestalteten Haupt-Template ist hervorragend realisierbar. Wir freuen uns auf eure Ideen!
+
+[top](#)
