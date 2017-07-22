@@ -70,7 +70,17 @@ Hier geht es um die Versandkosten, an denen du deine Kunden beteiligen kannst &n
 [top](#)
 
 ### Bezahl-Arten
+Zu den möglichen Bezahl-Arten zählen:
+* `Cash-in-advance` &ndash; Vorauszahlung
+* `Cash-on-delivery` &ndash; Zahlung per Nachnahme
+* `On-account` &ndash; Zahlung per Rechnung
+* `Paypal` &ndash; Zahlung per PayPal
 
+Bei allen Bezahlarten gibt es folgende Optionen:
+* `Is active` &ndash; Soll diese Bezahlart angeboten werden?
+* `Fee` &ndash; Welche Gebühren werden fällig, wenn der Kunde diese Bezahlart wählt.
+
+[top](#)
 
 ### Abschnitt: CATEGORIES
 Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) beschrieben.
