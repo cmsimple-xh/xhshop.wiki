@@ -70,6 +70,6 @@ Verfahre genau so, wie oben beschrieben. Nur der einzufügende Code sieht anders
 [top](#)
 
 ## Template-Designer
-Mit den obigen Erläuterungen dürfte es ein Leichtes sein, einen völlig anders aussehenden Shop zu gestalten. Auch das Zusammenspiel mit einem eigens für einen Shop gestalteten Haupt-Template ist hervorragend realisierbar. Wir freuen uns auf eure Ideen!
+Mit den obigen Erläuterungen dürfte es ein Leichtes sein, einen völlig anders aussehenden Shop zu gestalten. Auch das Zusammenspiel mit einem eigens für einen Shop gestalteten Haupt-Template ist hervorragend realisierbar. Wir freuen uns auf eure Ideen! Bis dann im Forum ;-)
 
 [top](#)
