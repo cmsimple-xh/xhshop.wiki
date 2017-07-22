@@ -85,7 +85,7 @@ Die Gebühren gibst du bitte mit Dezimalpunkt ein. Es sind hier auch negative We
 Bitte beachte auch, dass du _mindestens eine_ Bezahlart anbietest, die keine zusätzlichen Kosten verursacht (siehe auch [hier](https://github.com/cmsimple-xh/xhshop/wiki/Tipps#online-shopping-ist-gef%C3%A4hrlich)).
 
 Weitere Optionen bei PayPal-Zahlung:
-* `Email` &ndash; Das ist die E-Mail-Adresse, mit der du dich bei PayPal authentifzierst.
+* `Email` &ndash; Das ist die E-Mail-Adresse deines PayPal-Kontos. Dorthin wird überwiesen.
 * `Sandbox` &ndash; Nur zu Testzwecken sinnvoll. Mehr Infos dazu [hier](https://www.paypal.com/de/webapps/mpp/communication/sandbox).
 
 [top](#)
