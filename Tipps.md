@@ -1,7 +1,7 @@
 #### Auf dieser Seite:
 * [Im Wiki suchen](#im-wiki-suchen)
 * [Online-Shopping ist gefährlich](#online-shopping-ist-gef%C3%A4hrlich)
-* [Datenschutz](#datenschutz-cookies--co]
+* [Datenschutz](#datenschutz-cookies--co)
 * [hi_Fancybox](#hi_fancybox--gr%C3%B6%C3%9Fere-bilder-bei-klick)
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
