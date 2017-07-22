@@ -37,8 +37,9 @@ Also: `rot;grün;blau`. Der erste Artikel in dieser Aufzählung wird auch der vo
 * `Einzelpreis:` &ndash; Das ist der Einzelpreis des Artikels pro Versandeinheit. (Dezimaltrennzeichen entsprechend deiner Einstellung in der Sprachkonfiguration.)
 > **Bitte beachten:** Es ist zurzeit nicht möglich kostenlose Artikel (Einzelpreis = 0,00) über den Shop abzugeben.
 
-* `Steuersatz:` &ndash; Hier legst du fest, mit welchem Steuersatz der Artikel verkauft wird.
+* `Steuersatz:` &ndash; Hier legst du fest, mit welchem Steuersatz der Artikel verkauft werden soll.
 * `Versandeinheit xxx:` &ndash; Das `xxx` steht hier für die Versandeinheit, die du in der Sprachkonfiguration unter [`Shipping unit`](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) eingestellt hast. (Dort werden die Zusammenhänge auch näher erklärt.) Der Eintrag hier hat also Auswirkungen auf die Versandkosten-Berechnung.
 Beispiel: Hast du als Versandeinheit `kg` festgelegt und dein Artikel wiegt nur `250g`, dann trägst du hier also `0,25` ein. (Dezimaltrennzeichen entsprechend deiner Einstellung in der Sprachkonfiguration.)
+* `Lieferbar:` &ndash; Solange de Shop keine Bestandsverwaltung hat, musst du hier die Verfügbarkeit des Artikels steuern. (siehe auch [hier](https://github.com/cmsimple-xh/xhshop/wiki/Bekannte-Probleme#keine-bestandsverwaltung))
 
 [top](#)
