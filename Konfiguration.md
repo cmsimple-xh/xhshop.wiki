@@ -80,7 +80,13 @@ Bei allen Bezahlarten gibt es folgende Optionen:
 * `Is active` &ndash; Soll diese Bezahlart angeboten werden?
 * `Fee` &ndash; Welche Gebühren werden fällig, wenn der Kunde diese Bezahlart wählt.
 
-Die Gebühren gibst du bitte mit Dezimalpunkt ein. Es sind hier auch negative Werte möglich. Als Beispiel steht als Voreinstellung bei Vorauszahlung `-3.00`. Du gewährst also bei Vorauszahlung einen Nachlass von 3,00 € ein &ndash; Euro ist die voreingestellte Shop-Währung. Die Gebühren werden in Schritt 3 der Bestellung und in der Bestätigungsmail als `Gebühren:` bei positiven Werten, oder eben `Nachlass:` bei negativen ausgewiesen.
+Die Gebühren gibst du bitte mit Dezimalpunkt ein. Es sind hier auch negative Werte möglich. Als Beispiel steht als Voreinstellung bei Vorauszahlung `-3.00`. Du gewährst also bei Vorauszahlung einen Nachlass von 3,00 € &ndash; Euro ist die voreingestellte Shop-Währung. Die Gebühren werden in Schritt 3 der Bestellung und in der Bestätigungsmail als `Gebühren:` bei positiven Werten, oder eben `Nachlass:` bei negativen ausgewiesen.
+
+Bitte beachte auch, dass du _mindestens eine_ Bezahlart anbietest, die keine zusätzlichen Kosten verursacht (siehe auch [hier](https://github.com/cmsimple-xh/xhshop/wiki/Tipps#online-shopping-ist-gef%C3%A4hrlich)).
+
+Weitere Optionen bei PayPal-Zahlung:
+* `Email` &ndash; Das ist die E-Mail-Adresse, mit der du dich bei PayPal authentifzierst.
+* `Sandbox` &ndash; Nur zu Testzwecken sinnvoll. Mehr Infos dazu [hier](https://www.paypal.com/de/webapps/mpp/communication/sandbox).
 
 [top](#)
 
