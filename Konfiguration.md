@@ -5,6 +5,7 @@
     * [Abschnitt: Contact](#abschnitt-contact)
     * [Abschnitt: Taxes](#abschnitt-taxes) (Steuern)
     * [Abschnitt: Shipping](#abschnitt-shipping) (Versandkosten)
+    * [Bezahl-Arten](#bezahl-arten)
     * [Abschnitt: Categories](#abschnitt-categories)
 * [System-Prüfung durchführen](#system-pr%C3%BCfung-durchf%C3%BChren)
 
@@ -67,6 +68,9 @@ Hier geht es um die Versandkosten, an denen du deine Kunden beteiligen kannst &n
 - `Forwarding expenses` &ndash; Versandkosten-Staffelung: _-folgt-_
 
 [top](#)
+
+### Bezahl-Arten
+
 
 ### Abschnitt: CATEGORIES
 Hier werden nur einige grundlegende Kategorie-Einstellungen festgelegt. Ausführliche Informationen und Kategorie-Einstellmöglichkeiten werden [hier](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien) beschrieben.
