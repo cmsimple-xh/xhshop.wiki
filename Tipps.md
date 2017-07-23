@@ -79,7 +79,7 @@ Es steht dir völlig frei diese Vorlagendatei beliebig zu ändern. Du kannst die
 
 Besonders zu beachten ist die Zeile:<br>
 `%pa%;%pname%;%pvat%;%pprice%;%psum%`<br>
-Diese Zeile enthält die bestellten Artikel. Sie wird solange wiederholt, bis alle bestellten Artikel aufgelistet sin.
+Diese Zeile enthält die bestellten Artikel. Sie wird solange wiederholt, bis alle bestellten Artikel aufgelistet sind.
 
 Die verfügbaren Platzhalter findest du in der Datei `xhshop\classes\FrontEndController.php` ab folgender Zeile:
 ```php
