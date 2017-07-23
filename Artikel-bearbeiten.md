@@ -47,5 +47,9 @@ Beispiel: Hast du als Versandeinheit `kg` festgelegt und dein Artikel wiegt nur 
 * `Kategorien:` &ndash; Dieser Punkt ist nur vorhanden, wenn du in der [Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-categories) die Verwendung von Kategorien eingeschaltet hast.
 Du kannst hier den Artikel einer oder auch mehreren Kategorien zuordnen. (Bei Desktop-Browsern geht das meistens mit `STRG + Click` &ndash; mit der gleichen Kombination kannst du auch bereits ausgewählte Seiten wieder deaktivieren.) Die Kategorien müssen natürlich bereits vorhanden sein ([Kategorien bearbeiten](https://github.com/cmsimple-xh/xhshop/wiki/Kategorien#kategorien-bearbeiten)).
 * `Teaser:` &ndash; Der Teaser ist eine Kurzbeschreibung/ ein „Anreißer-Text“ des Artikels. Fasse dich kurz! Der Teaser wird in der Shop-Übersicht zum Artikel angezeigt. Zusätzlich wird dieser Text als Vorspann, nach der Überschrift und vor der ausführlichen Beschreibung, auf der Artikel-Detailseite verwendet.
+* `Beschreibung:` &ndash; Hier kannst du den Artikel ausführlich beschreiben. Du kannst auch weitere Bilder hinzufügen oder Links zu verwandten Artikeln. Mengenmäßig gibt es keine Begrenzungen.
+> **Hinweis:**<br>
+Wenn du **keine** ausführliche Beschreibung eingibst, wird es zu diesem Artikel auch **keine Detailseite** geben.<br>
+> Wenn du **keine** ausführliche Beschreibung eingibst und zusätzlich unter `Button anlegen auf:` eine CMS-Seite auswählst (siehe oben), dann werden zu diesem Artikel wieder Detail-Links angezeigt (Button Artiklel-Details, Überschrift und Bild) die dann allerdings zur ausgewählten CMS-Seite führen.
 
 [top](#)
