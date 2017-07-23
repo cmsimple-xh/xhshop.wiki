@@ -74,7 +74,7 @@ Leider (oder gottseidank), wird das schwerlich die optimale Lösung für alle se
 Wow! Was ist denn das für ein Zahlen-Chaos?<br>
 Ist es nicht! Ist ganz simpel ;-)<br>
 Gehen wir die Sache mal durch. Du erinnerst dich sicher, dass in der Sprachkonfiguration `kg` als Versandeinheit eingestellt sind. Das bedeutet, dass du die Versandkosten nach Gewicht berechnest.<br>
-Zunächst fällt auf, dass es mehrere Zeilen gibt mit jeweils einem Länderkürzel davor. Die Kürzel wurden in der [Sprachkonfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) unter `Shipping countries` festgelegt. Betrachten wir mal die Erste Zeile genauer:<br>
+Zunächst fällt auf, dass es mehrere Zeilen gibt mit jeweils einem Länderkürzel davor. Die Kürzel wurden in der [Sprachkonfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) unter `Shipping countries` festgelegt. Betrachten wir mal die erste Zeile genauer:<br>
 `DE:` heißt natürlich: Diese Zeile gilt für Deutschland.<br>
 Der erste Wert `1=4.50;` bedeutet: Von 0 bis 1kg betragen die Versandkosten 4,50 €.<br>
 Der zweite Wert `3= 6.25;` bedeutet: Von 1 bis 3kg betragen die Versandkosten 6,25 €.<br>
