@@ -1,7 +1,7 @@
 #### Auf dieser Seite:
 * [Die Shop-Übersicht](#die-shop-%C3%9Cbersicht)
 * [Artikel bearbeiten](#artikel-bearbeiten)
-* [Einen neuen Artikel anlegen]
+* [Einen neuen Artikel anlegen](#einen-neuen-artikel-anlegen)
 
 ***
 
