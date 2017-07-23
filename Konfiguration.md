@@ -73,7 +73,7 @@ Leider (oder gottseidank), wird das schwerlich die optimale Lösung für alle se
 `FR: 1=9.00; 3=12.50; 6=19.50; 48.00`<br>
 Wow! Was ist denn das für ein Zahlen-Chaos?<br>
 Ist es nicht! Ist ganz simpel ;-)<br>
-
+Gehen wir die Sache mal durch. Zunächst fällt auf, dass es mehrere Zeilen gibt mit jeweils einem Länderkürzel davor. Die Kürzel wurden in der [Sprachkonfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) unter `Shipping countries` festgelegt.
 
 [top](#)
 
