@@ -77,6 +77,10 @@ Die mit dem Shop ausgelieferte Vorlage hat die Kodierung `utf-8 (with BOM)`. Der
 
 Es steht dir völlig frei diese Vorlagendatei beliebig zu ändern. Du kannst die Kodierung auch ändern, falls du ein anderes Format für den Import in ein anderes Programm benötigst.
 
+Besonders zu beachten ist die Zeile:<br>
+`%pa%;%pname%;%pvat%;%pprice%;%psum%`<br>
+Diese Zeile enthält die bestellten Artikel. Sie wird solange wiederholt, bis alle bestellten Artikel aufgelistet sin.
+
 Die verfügbaren Platzhalter findest du in der Datei `xhshop\classes\FrontEndController.php` ab folgender Zeile:
 ```php
 $replacements = array( ...
