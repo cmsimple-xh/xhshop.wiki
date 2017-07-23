@@ -1,7 +1,7 @@
 #### Auf dieser Seite:
 * [Die Shop-Übersicht](#die-shop-%C3%9Cbersicht)
 * [Artikel bearbeiten](#artikel-bearbeiten)
-* [Neuen Artikel anlegen]
+* [Einen neuen Artikel anlegen]
 
 ***
 
@@ -51,5 +51,12 @@ Du kannst hier den Artikel einer oder auch mehreren Kategorien zuordnen. (Bei De
 > **Hinweis:**<br>
 Wenn du **keine** ausführliche Beschreibung eingibst, wird es zu diesem Artikel auch **keine Detailseite** geben.<br>
 > Wenn du **keine** ausführliche Beschreibung eingibst und zusätzlich unter `Button anlegen auf:` eine CMS-Seite auswählst (siehe oben), dann werden zu diesem Artikel wieder Detail-Links angezeigt (Button Artiklel-Details, Überschrift und Bild) die dann allerdings zur ausgewählten CMS-Seite führen.
+
+[top](#)
+
+## Einen neuen Artikel anlegen
+`Adminmenü ⇒ Plugins ⇒ xhshop ⇒ Neuer Artikel`
+
+Hier gehst du genau so vor, wie [oben](#artikel-bearbeiten) beschrieben.
 
 [top](#)
