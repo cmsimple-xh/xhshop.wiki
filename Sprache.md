@@ -19,7 +19,8 @@ Es gibt aber einen kleinen Stolperstein: Angenommen, du verwendest für Deutsch 
 - `Shipping countries` &ndash; Eine Liste (durch Semikolon unterteilt) mit den Ländern, in die du liefern möchtest.<br>
 Beispiel: `DE=Deutschland;AT=Österreich;CH=Schweiz;FR=Frankreich`<br>
 Dem Land wird jeweils ein Landeskürzel und ein Gleichheitszeichen vorangestellt.<br>
-Die Ländernamen (ohne Kürzel) werden im Schritt 2 einer Bestellung, bei der Adress-Erfassung, in einer Auswahlliste angeboten.
+Die Ländernamen (ohne Kürzel) werden im Schritt 2 einer Bestellung, bei der Adress-Erfassung, in einer Auswahlliste angeboten.<br>
+Die Länderkürzel kannst du frei wählen. Sie werden für dich wichtig, wenn du die [Versandkosten](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shipping) und deren Staffelung festlegen willst.
 - `Bill dateformat` &ndash; Das Datums-Format, wie es auf der Rechnung in `bill.rtf` erscheinen soll (siehe dazu auch [Bill format](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop)). Wähle hier ein Format, wie es in dem jeweiligen Land/ der Sprache üblich ist. Voreinstellung: `d.m.Y`
     - (Hilfe zu [Datumsformaten](http://php.net/manual/de/function.date.php#refsect1-function.date-parameters))
 - `Email attachment` &ndash; Der Name einer Datei, die der Bestätigungs-Mail an den Kunden anghängt werden kann. Das könnte zum Beispiel ein PDF mit deinen AGB oder auch andere Informationen sein. Die zu verschickende Datei muss im Ordner `xhshop/templates/frontend/confirmation_email/` vorhanden sein. Es können hier also sprachabhängige Dateien angehängt werden. Voreinstellung `leer` (kein Eintrag).
