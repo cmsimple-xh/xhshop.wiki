@@ -73,7 +73,14 @@ Leider (oder gottseidank), wird das schwerlich die optimale Lösung für alle se
 `FR: 1=9.00; 3=12.50; 6=19.50; 48.00`<br>
 Wow! Was ist denn das für ein Zahlen-Chaos?<br>
 Ist es nicht! Ist ganz simpel ;-)<br>
-Gehen wir die Sache mal durch. Zunächst fällt auf, dass es mehrere Zeilen gibt mit jeweils einem Länderkürzel davor. Die Kürzel wurden in der [Sprachkonfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) unter `Shipping countries` festgelegt.
+Gehen wir die Sache mal durch. Du erinnerst dich sicher, dass in der Sprachkonfiguration `kg` als Versandeinheit eingestellt sind. Das bedeutet, dass du die Versandkosten nach Gewicht berechnest.<br>
+Zunächst fällt auf, dass es mehrere Zeilen gibt mit jeweils einem Länderkürzel davor. Die Kürzel wurden in der [Sprachkonfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) unter `Shipping countries` festgelegt. Betrachten wir mal die Erste Zeile genauer:<br>
+`DE:` heißt natürlich: Diese Zeile gilt für Deutschland.<br>
+Der erste Wert `1=4.50;` bedeutet: Von 0 bis 1kg betragen die Versandkosten 4,50 €.<br>
+Der zweite Wert `3= 6.25;` bedeutet: Von 1 bis 3kg betragen die Versandkosten 6,25 €.<br>
+Der dritte Wert `6= 9.75;` bedeutet: Von 3 bis 6kg betragen die Versandkosten 9,75 €.<br>
+Der letzte Wert in einer Zeile bedeutet immer die höchsmöglichen Versandkosten, im Beispiel also: Alles, was mehr als 6kg wiegt, wird 24,00 € kosten.
+
 
 [top](#)
 
