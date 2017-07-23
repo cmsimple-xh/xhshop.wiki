@@ -20,7 +20,7 @@ Das ist natürlich Quatsch. Diese provokative Überschrift soll dich aber daran 
 [top](#)
 
 ## Datenschutz, Cookies & Co
-Vielleicht ist es für die Ausarbeitung deiner Datenschutzerklärung wichtig: Alle während eines Bestellvorgangs erfassten Daten werden in einem Session-Cookie gespeichert. Beim Kauf-Abschluss werden diese Daten gelöscht. Beim Schließen des Browsers (oder beim Löschen der History) erlischt das Session-Cookie komplett. Die Daten existieren allerdings weiterhin in den erzeugten E-Mails. Außerdem wird die erfasste E-Mail-Adresse des Bestellers in das CMS-Logfile geschrieben. Das sind die technischen Hintergründe. Wie du mit den Daten in den Mails und im Lofile umgehst, ist deine Sache. Das solltest du vielleicht in deiner Datenschutzerklärung bzw. deinen AGB offenlegen.
+Vielleicht ist es für die Ausarbeitung deiner Datenschutzerklärung wichtig: Alle während eines Bestellvorgangs erfassten Daten werden in einem Session-Cookie gespeichert. Beim Kauf-Abschluss werden diese Daten gelöscht. Beim Schließen des Browsers (oder beim Löschen der History) erlischt das Session-Cookie komplett. Die Daten existieren allerdings weiterhin in den erzeugten E-Mails. Außerdem wird die erfasste E-Mail-Adresse des Bestellers in das CMS-Logfile geschrieben. Das sind die technischen Hintergründe. Wie du mit den Daten in den Mails und im Logfile umgehst, ist deine Sache. Das solltest du vielleicht in deiner Datenschutzerklärung bzw. deinen AGB offenlegen.
 
 [top](#)
 
