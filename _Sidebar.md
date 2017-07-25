@@ -1,6 +1,6 @@
 # Inhalt
 * [Home](https://github.com/cmsimple-xh/xhshop/wiki)
-* [Voraussetzungeb und Installation](https://github.com/cmsimple-xh/xhshop/wiki/Voraussetzungen-und-Installation)
+* [Voraussetzungen und Installation](https://github.com/cmsimple-xh/xhshop/wiki/Voraussetzungen-und-Installation)
 * [Start](https://github.com/cmsimple-xh/xhshop/wiki/Start)
 * [Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration)
 * [Sprache](https://github.com/cmsimple-xh/xhshop/wiki/Sprache)
