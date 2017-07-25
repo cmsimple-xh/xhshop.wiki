@@ -16,15 +16,17 @@ Nach dem Entpacken findest du 3 Ordner vor: `content`, `plugins` und `userfiles`
 
 **Der Ordner `content`**<br>
 Kopiere den darin enthaltenen Ordner `xhshop` komplett in den Ordner `content` deiner CMSimple_XH-Installation.<br>
-Der Ordner `xhshop` enthält die `catalog.php` mit allen Daten aller Shop-Artikel und Kategorien, die zur Demonstration ausgeliefert werden. Die Speicherung im Content-Ordner hat den Vorteil, dass die Daten bei einer Neuinstallation oder einem Update des Shops erhalten bleiben. Außerdem enthält dieser Ordner einen weiteren: `tmp_orders`, der zur Zwischenspeicherung temporärer Daten von PayPal-Bestellungen dient.
+Dieser Ordner enthält die `catalog.php` mit allen Daten aller Shop-Artikel und Kategorien, die zur Demonstration ausgeliefert werden. Die Speicherung im Content-Ordner hat den Vorteil, dass die Daten bei einer Neuinstallation oder einem Update des Shops erhalten bleiben. Außerdem enthält dieser Ordner einen weiteren: `tmp_orders`, der zur Zwischenspeicherung temporärer Daten bei PayPal-Bestellungen dient.
 
 **Der Ordner `plugins`**<br>
 Kopiere den darin enthaltenen Ordner `xhshop` komplett in den Ordner `plugins` deiner CMSimple_XH-Installation.<br>
+Dieser Ordner enthält das XH-Shop-Plugin. Sorge hier für Schreibrechte (0755) für die Unterverzeichnisse `config/`, `css/` und `languages/`.
 
-4. Lade das gesamte Verzeichnis `xhshop/` auf deinen Server in das CMSimple_XH-Verzeichnis `plugins/`. (catalog.php!)
-5. Sorge für Schreibrechte (0755) für die Unterverzeichnisse `config/`, `css/`, ~~`data/`~~ und `languages/`. ~~Falls du eine Bezahlung über PayPal ermöglichen willst, dann muss das Verzeichnis `classes/paymentmodules/paypal/tmp_orders/`ebenfalls Schreibrechte erhalten.~~
+**Der Ordner `userfiles`**<br>
+Kopiere den darin enthaltenen Ordner `images/shop/` komplett in den Ordner `userfiles/images/` deiner CMSimple_XH-Installation.<br>
+Dieser Ordner enthält Beispielbilder, die zur Demonstration ausgeliefert werden.
 
-Im Download-Paket sind einige Beispielartikel mit Bildern enthalten. ~~Die Bilder für den Shop befinden sich im Ordner `userfiles/images/shop/`. Es empfiehlt sich, diese Bilder zunächst ebenfalls in den gleichen Ordner deiner CMSimple_XH-Installation zu kopieren.~~ Später – wenn du deine eigenen Artikel eingepflegt hast – kannst du diese Beispielbilder löschen.
+[top](#)
 
 ***
 Weiter mit [[Start|Start]]
