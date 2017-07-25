@@ -12,7 +12,7 @@ Für einen erfolgreichen Einsatz des **XH-Shops** müssen folgende Mindestvoraus
 2. Lade dir die aktuellste XH-Shop-Version [hier](https://github.com/cmsimple-xh/xhshop/releases) herunter.
 3. Entpacke das heruntergeladene ZIP-Archiv auf deinem Computer.
 
-Nach dem Entpacken findest du 3 Ordner vor: `content`, `plugins` und `userfiles`. Diese Ordner repräsentieren die **Ziel**ordner deiner CMSimple_XH-Installation &ndash; das heißt, die Inhalte dieser Ordner müssen in die entsprechenden Ordner deiner CMSimple_XH-Installation kopiert werden.
+Nach dem Entpacken findest du 3 Ordner vor: `content`, `plugins` und `userfiles`. Diese Ordner repräsentieren die **Ziel**ordner deiner CMSimple_XH-Installation &ndash; das heißt, **die Inhalte** dieser Ordner müssen in die entsprechenden Ordner deiner CMSimple_XH-Installation kopiert werden.
 
 **Der Ordner `content`**<br>
 Kopiere den darin enthaltenen Ordner `xhshop` komplett in den Ordner `content` deiner CMSimple_XH-Installation.<br>
