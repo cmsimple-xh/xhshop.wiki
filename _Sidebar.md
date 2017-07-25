@@ -8,5 +8,4 @@
 * [Artikel bearbeiten](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten)
 * [Templates](https://github.com/cmsimple-xh/xhshop/wiki/Templates)
 * [Tipps](https://github.com/cmsimple-xh/xhshop/wiki/Tipps)
-* [xhshop vs. wellrad](https://github.com/cmsimple-xh/xhshop/wiki/xhshop-vs.-wellrad)
 * [Bekannte Probleme](https://github.com/cmsimple-xh/xhshop/wiki/Bekannte-Probleme)
