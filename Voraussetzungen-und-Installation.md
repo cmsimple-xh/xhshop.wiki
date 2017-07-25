@@ -1,5 +1,5 @@
 ## Voraussetzungen
-Für eine erfolgreiche Benutzung des **XH-Shops** müssen folgende Mindestvoraussetzungen erfüllt sein:
+Für einen erfolgreichen Einsatz des **XH-Shops** müssen folgende Mindestvoraussetzungen erfüllt sein:
 * CMSimple_XH ≥ 1.6.3
 * PHP ≥ 5.3.0
 * Plugin [FA_XH](http://3-magi.net/?CMSimple_XH/Fa_XH) (ist ab CMSimple_XH 1.7.0 schon dabei)
