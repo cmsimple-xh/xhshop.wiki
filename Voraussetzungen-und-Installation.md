@@ -24,7 +24,7 @@ Dieser Ordner enthält das XH-Shop-Plugin. Sorge hier für Schreibrechte (0755) 
 
 **Der Ordner `userfiles`**<br>
 Kopiere den darin enthaltenen Ordner `images/shop/` komplett in den Ordner `userfiles/images/` deiner CMSimple_XH-Installation.<br>
-Dieser Ordner enthält Beispielbilder, die zur Demonstration ausgeliefert werden.
+Dieser Ordner enthält Beispielbilder, die zur Demonstration ausgeliefert werden. Du kannst diese Demo-Bilder später entfernen, sobald du eigene Artikel mit eigenen Bildern angelegt hast.
 
 [top](#)
 
