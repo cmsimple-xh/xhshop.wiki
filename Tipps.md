@@ -54,6 +54,8 @@ label.xhsFormLabel.xhsRequired::before {
 }
 ```
 
+[top](#)
+
 ## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = rtf` gewählt hast.
 
