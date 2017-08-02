@@ -5,6 +5,7 @@
 * [hi_Fancybox](#hi_fancybox--gr%C3%B6%C3%9Fere-bilder-bei-klick)
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
+* [Erforderliche Felder markieren](#erforderliche-felder-markieren)
 * [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
 * [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
 
@@ -44,6 +45,14 @@ Das wäre sehr ungünstig, denn **du** müsstest bezahlen.
 Das heißt: Setze deinen Mindestbestellwert unbedingt höher an, als die Summe aller gewährten Nachlässe. Oder: Sorge dafür, dass der billigste Artikel immer noch teurer ist als alle möglichen Nachlässe zusammen. (Beachte in diesem Zusammenhang auch [`Artikel bearbeiten/ Einzelpreis`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten)).
 
 [top](#)
+
+## Erforderliche Felder markieren
+Bei der Erfassung der Kunden-Daten (Schritt 2 einer Bestellung) sind die meisten Felder Pflichtfelder. Diese sind nicht besonders gekennzeichnet, weil der Browser das Formular bei Ungültigkeit nicht abschickt (bzw. nicht abschicken sollte). Die Erklärungstexte (Labels) zu diesen erforderlichen Feldern haben alle eine CSS-Klasse: `xhsRequired`, sodass es einfach ist eine optische Hervorhebung zu erreichen (ab Version 1.0rc1). Im Plugin-Stylesheet ist diese Klasse schon angelegt &ndash; ohne Eintrag `label.xhsFormLabel.xhsRequired {}`. Du könntest dort also Farben oder was auch immer angeben. Möchtest du evtl. das klassische Sternchen `*` vor den Labels haben, dann müsstest du hinzufügen:
+```css
+label.xhsFormLabel.xhsRequired::before {
+    content: "* ";
+}
+```
 
 ## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = rtf` gewählt hast.
@@ -85,8 +94,5 @@ Die verfügbaren Platzhalter findest du in der Datei `xhshop\classes\FrontEndCon
 ```php
 $replacements = array( ...
 ```
-
-
-
 
 [top](#)
