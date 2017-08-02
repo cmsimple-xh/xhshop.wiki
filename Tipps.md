@@ -27,7 +27,7 @@ Vielleicht ist es für die Ausarbeitung deiner Datenschutzerklärung wichtig: Al
 [top](#)
 
 ## Wartungsmodus
-Bitte bedenke, dass in deinem Shop jederzeit Bestellungen ausgeführt werden könnten &ndash; sofern er online ist. Falls du vorhast irgendwelche schwerwiegenden Einstellungen zu verändern, solltest du **vorher den Shop in den Wartungsmodus versetzen** und damit Bestellungen zeitweise verhindern. Wenn du lediglich einen Tippfehler korrigieren oder nur einen neuen Artikel anlegen willst, ist das nicht nötig.
+Bitte bedenke, dass in deinem Shop jederzeit Bestellungen ausgeführt werden könnten &ndash; sofern er online ist. Falls du vorhast irgendwelche schwerwiegenden Einstellungen zu verändern, solltest du **vorher den Shop in den Wartungsmodus versetzen** und damit Bestellungen zeitweise verhindern. Außerdem werden dadurch alle gerade aktiven Warenkörbe ungültig gemacht. Das verhindert Überschneidungen mit deinen Änderungen. Wenn du lediglich einen Tippfehler korrigieren oder nur einen neuen Artikel anlegen willst, ist das nicht nötig.
 
 [top](#)
 
