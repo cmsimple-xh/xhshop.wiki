@@ -25,6 +25,11 @@ Vielleicht ist es für die Ausarbeitung deiner Datenschutzerklärung wichtig: Al
 
 [top](#)
 
+## Wartungsmodus
+Bitte bedenke, dass in deinem Shop jederzeit Bestellungen ausgeführt werden könnten &ndash; sofern er online ist. Falls du vorhast irgendwelche schwerwiegenden Einstellungen zu verändern, solltest du **vorher den Shop in den Wartungsmodus versetzen** und damit Bestellungen zeitweise verhindern. Wenn du lediglich einen Tippfehler korrigieren oder nur einen neuen Artikel anlegen willst, ist das nicht nötig.
+
+[top](#)
+
 ## hi_fancybox &ndash; Größere Bilder bei Klick
 Wenn du bei einem Artikel [`Vorschaubild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) und [`Bild`](https://github.com/cmsimple-xh/xhshop/wiki/Artikel-bearbeiten#artikel-bearbeiten) festgelegt hast, wird auf den Detailseiten zunächst die Vorschau-Version angezeigt. Bei Klick darauf zeigt der Browser die größere Version an. Man muss dann den zurück-Button des Browsers bemühen, um zum Shop zurückzukehren.
 
