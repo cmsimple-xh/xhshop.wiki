@@ -104,5 +104,3 @@ $replacements = array( ...
 ```
 
 [top](#)
-
-test
