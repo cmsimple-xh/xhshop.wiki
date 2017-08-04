@@ -29,7 +29,7 @@ Wie bei CMSimple_XH üblich, werden die Einstellmöglichkeiten in Abschnitte unt
 
 > **Hinweis:** Gehe hier bitte sehr sorgfältig vor. Alles, was du hier tust, hat schwerwiegende Auswirkungen auf deinen Shop. Die Beispielkonfiguration solltest du in jedem Fall mit deinen eigenen Daten überschreiben. Gehe Punkt für Punkt **alles** durch.
 
-> **Hinweis:** Alle Zahleneingaben müssen mit Dezimalpunkt erfolgen!
+> **Hinweis:** Alle Zahleneingaben müssen hier mit Dezimalpunkt erfolgen!
 
 ### Abschnitt: SHOP
 Hier werden allgemeine Shop-Einstellungen vorgenommen.
