@@ -8,7 +8,7 @@
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
 * [Erforderliche Felder markieren](#erforderliche-felder-markieren)
 * [E-Mail-Anhänge](#e-mail-anh%C3%A4nge)
-    * [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
+    * [RTF-Datei für eigene Zwecke anpassen](#rtf-datei-f%C3%BCr-eigene-zwecke-anpassen)
     * [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
@@ -66,12 +66,12 @@ label.xhsFormLabel.xhsRequired::before {
 ## E-Mail-Anhänge
 Nach jeder Bestellung erhältst du eine E-Mail von deinem Shop, die alle für den Versand erforderlichen Daten enthält. Du hast die Möglichkeit, zusammen mit dieser Mail verschiedene Anhänge zu verschicken, die du eventuell für eine Weiterverarbeitung mit anderen Programmen benötigst. Zurzeit werden 3 Dateiformate unterstützt: `RTF` (_Rich Text Format_), `CSV` (_Comma-separated values_ oder _Character-separated values_) und `EML` (_email_).
 
-Welche Daten in den Dateien enthalten sein sollen und wie sie gestaltet sind, kannst du völlig frei nach deinen Bedürfnissen anpassen. Dazu gibt es jeweils eine Vorlagendatei im Verzeichnis `plugins/xhshop/templates/frontend/confirmation_email/`. Die Dateinamen enthalten zur besseren Unterscheidung jeweils ein `.tpl`. Die mitgelieferten Beispieldateien (die wirklich nur zu Demonstrationszwecken geeignet sind) heißen also: `bill.tpl.rtf`, `bill.tpl.csv` und  `bill.tpl.eml`. Es ist durchaus möglich noch weitere oder andere Dateien anzulegen. Wichtig ist dabei nur, dass es eine Vorlagendatei im genannten Ordner gibt &ndash; zum Beispiel: `daten.tpl.csv` &ndash; und der entsprechende Eintrag unter [Sprache: Email bills](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) vorgenommen wird. Der Beispiel-Eintrag hieße dann dort: `daten.csv`. Im Folgenden werden die Möglichkeiten der einzelnen Datei-Formate näher beschrieben.
+Welche Daten in den Dateien enthalten sein sollen und wie sie gestaltet sind, kannst du völlig frei nach deinen Bedürfnissen anpassen. Dazu gibt es jeweils eine Vorlagendatei im Verzeichnis `plugins/xhshop/templates/frontend/confirmation_email/`. Die Dateinamen enthalten zur besseren Unterscheidung jeweils ein `.tpl`. Die mitgelieferten Beispieldateien (die wirklich nur zu Demonstrationszwecken geeignet sind) heißen also: `bill.tpl.rtf`, `bill.tpl.csv` und  `bill.tpl.eml`. Es ist durchaus möglich noch weitere Dateien anzulegen. Wichtig ist dabei nur, dass es eine Vorlagendatei (in einem der drei Formate) im genannten Ordner gibt &ndash; zum Beispiel: `daten.tpl.csv` &ndash; und der entsprechende Eintrag unter [Sprache: Email bills](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) vorgenommen wird. Der Beispiel-Eintrag hieße dann dort: `daten.csv`. Im Folgenden werden die Möglichkeiten der einzelnen Datei-Formate näher beschrieben.
 
-### Rechnungsvorlage (rtf) für eigene Zwecke anpassen
+### RTF-Datei für eigene Zwecke anpassen
 Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
 
-Die Rechnungsgestaltung ist in der Datei `billtemplate.rtf` (Rich Text Format) festgelegt, die im Ordner `xhshop/templates/frontend/confirmation_email/` liegt. Du kannst `billtemplate.rtf` beliebig umgestalten &ndash; Texte, Grafik oder Tabellen hinzufügen, formatieren, ändern oder löschen. Es ist sinnvoll, zu Beginn eine Sicherungskopie von `billtemplate.rtf` anzulegen. Das Ergebnis deiner  Änderungen in `billtemplate.rtf` siehst du nach einem Testkauf in der angehängten `bill.rtf`.
+Die Rechnungsgestaltung ist in der Datei `bill.tpl.rtf` (Rich Text Format) festgelegt, die im Ordner `xhshop/templates/frontend/confirmation_email/` liegt. Du kannst `bill.tpl.rtf` beliebig umgestalten &ndash; Texte, Grafik oder Tabellen hinzufügen, formatieren, ändern oder löschen. Es ist sinnvoll, zu Beginn eine Sicherungskopie von `bill.tpl.rtf` anzulegen. Das Ergebnis deiner  Änderungen in `bill.tpl.rtf` siehst du nach einem Testkauf in der angehängten `bill.rtf`.
 
 XH-Shop ersetzt bei der Rechnungsgenerierung nur die in %-Zeichen eingebetteten Platzhalter durch den richtigen Inhalt. Die `%Platzhalter%` werden also mit Inhalt gefüllt. Du kannst sie natürlich auch an andere Textstellen oder in eine selbst gestaltete Tabelle verschieben oder kopieren, oder je nach Bedarf auch löschen. 
 
@@ -79,7 +79,7 @@ In die Tabellenzeile mit den Platzhaltern `%pa%	| %pname% (%pvat%) | %pprice% | 
 
 Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Excel) zu importieren. Wenn die Daten in einer Tabelle stehen, kannst du die Tabellenfelder markieren und in deine Datenbank ziehen. Bei Bedarf kannst du in `billtemplate.rtf` eine eigene Tabelle entwerfen, die alle von dir benötigten Daten enthält, indem du die `%Platzhalter%` in das passende Feld kopierst. Dabei die Schreibweise und Prozentzeichen nicht verändern!
 
-Die verfügbaren Platzhalter findest du in der Datei `xhshop\classes\FrontEndController.php` ab folgender Zeile:
+Die verfügbaren Platzhalter findest du in der Datei `xhshop/classes/FrontEndController.php` ab folgender Zeile:
 ```php
 $replacements = array( ...
 ```
@@ -89,7 +89,7 @@ $replacements = array( ...
 ### CSV-Datei für eigene Zwecke anpassen
 **CSV** (_Comma-separated values_ oder _Character-separated values_) Dieser Mail-Anhang ist vor allem dazu gedacht, Daten in andere Programme zu übernehmen. Enthalten sind so ziemlich alle Daten, die während eines Bestellvorgangs erfasst wurden. Der einfachste Weg ist, den CSV-Mail-Anhang direkt in einer Tabellenkalkulation (Excel, Calc oder Ähnliches) zu öffnen. Von dort können die Zelleninhalte leicht per Copy&Paste in andere Programme übertragen werden. Die meisten Buchhaltungs- oder Warenwirtschaftssysteme haben aber auch einen CSV-Import-Filter, mit dem ein Direktimport noch komfortabler ist. Es ist ein Leichtes, die Vorlage für den Versand dieser Datei zu verändern und an deine speziellen Bedürfnisse/ dein Weiterverarbeitungsprogramm anzupassen.
 
-Die Vorlage für den CSV-Dateianhang heißt `billtemplate.csv` und befindet sich im Ordner `xhshop\templates\frontend\confirmation_email\`. Es handelt sich um eine Textdatei in einem bestimmten Format mit einer bestimmten Kodierung.
+Die Vorlage für den CSV-Dateianhang heißt `bill.tpl.csv` und befindet sich im Ordner `xhshop/templates/frontend/confirmation_email/`. Es handelt sich um eine Textdatei in einem bestimmten Format mit einer bestimmten Kodierung.
 Deshalb solltest du zum Bearbeiten unbedingt einen Editor verwenden, der mit verschiedenen Kodierungen umgehen kann (Tipp: notepad++).
 
 Die mit dem Shop ausgelieferte Vorlage hat die Kodierung `utf-8 (with BOM)`. Der Grund dafür ist simpel: Der Mail-Anhang lässt sich dadurch ohne weitere Konvertierung direkt in Excel (ab Version 2010) öffnen.
@@ -100,7 +100,7 @@ Besonders zu beachten ist die Zeile:<br>
 `%pa%;%pname%;%pvat%;%pprice%;%psum%`<br>
 Diese Zeile enthält die bestellten Artikel. Sie wird solange wiederholt, bis alle bestellten Artikel aufgelistet sind.
 
-Die verfügbaren Platzhalter findest du in der Datei `xhshop\classes\FrontEndController.php` ab folgender Zeile:
+Die verfügbaren Platzhalter findest du in der Datei `xhshop/classes/FrontEndController.php` ab folgender Zeile:
 ```php
 $replacements = array( ...
 ```
