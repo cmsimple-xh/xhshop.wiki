@@ -69,6 +69,8 @@ Nach jeder Bestellung erhältst du eine E-Mail von deinem Shop, die alle für de
 
 Welche Daten in den Dateien enthalten sein sollen und wie sie gestaltet sind, kannst du völlig frei nach deinen Bedürfnissen anpassen. Dazu gibt es jeweils eine Vorlagendatei im Verzeichnis `plugins/xhshop/templates/frontend/confirmation_email/`. Die Dateinamen enthalten zur besseren Unterscheidung jeweils ein `.tpl`. Die mitgelieferten Beispieldateien (die wirklich nur zu Demonstrationszwecken geeignet sind) heißen also: `bill.tpl.rtf`, `bill.tpl.csv` und  `bill.tpl.eml`. Es ist durchaus möglich noch weitere Dateien anzulegen. Wichtig ist dabei nur, dass es eine Vorlagendatei (in einem der drei Formate) im genannten Ordner gibt &ndash; zum Beispiel: `daten.tpl.csv` &ndash; und der entsprechende Eintrag unter [Sprache: Email bills](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) vorgenommen wird. Der Beispiel-Eintrag hieße dann dort: `daten.csv`. Im Folgenden werden die Möglichkeiten der einzelnen Datei-Formate näher beschrieben.
 
+[top](#)
+
 ### RTF-Datei für eigene Zwecke anpassen
 Die RTF-Datei ist in erster Linie dazu gedacht, eine Art Rechnung oder Lieferschein zu erhalten, die du an den Kunden versenden kannst oder für deine eigene Buchhaltung ablegst.
 
@@ -109,9 +111,11 @@ $replacements = array( ...
 [top](#)
 
 ### Die EML-Datei
-Diese Datei ist dazu gedacht, eine komplett fertige E-Mail verfügbar zu haben um sie zum Beispiel als Versandbestätigung an den Kunden zu senden. Also, nachdem du die bestellten Artikel zum Versand gegeben hast, öffnest du diesen Anhang. Es erscheint in deinem Mailprogramm eine Mail, als ob du sie ganz normal erhalten hättest. Jetzt wählst du im Mail-Programm "Nachricht als neu bearbeiten". In Thunderbird funktioniert das mit `Strg-E`. Damit hast du eine versandfertige E-Mail mit allen erforderlichen Daten, die du abschicken kannst.
+Diese Datei ist dazu gedacht, eine komplett fertige E-Mail verfügbar zu haben um sie zum Beispiel als Versandbestätigung an den Kunden zu senden. Zur weiteren Verwendung benötigst du ein Mail-Programm, das eml-Dateien öffnen oder importieren kann. Aktuelle Mail-Programme, wie z.B. Thunderbird oder Outlook, sollten dazu in der Lage sein.
 
-Wie auch bei den anderen beschriebenen Formaten, kannst du Inhalt und Gestaltung dieser Mail leicht anpassen. Die Vorlage für den EML-Dateianhang heißt `bill.tpl.eml` und befindet sich im Ordner `xhshop/templates/frontend/confirmation_email/`. Bis auf die erste Zeile handelt es sich um eine einfache html-Datei. Die erste Zeile wird als **Betreff** verwendet.
+Also, nachdem du die bestellten Artikel zum Versand gegeben hast, öffnest du diesen Anhang. Es erscheint in deinem Mailprogramm eine Mail, als ob du sie ganz normal erhalten hättest. Jetzt wählst du im Mail-Programm "Nachricht als neu bearbeiten". In Thunderbird funktioniert das mit `Strg-E`. Damit hast du eine versandfertige E-Mail mit allen erforderlichen Daten, die du abschicken kannst.
+
+Wie auch bei den anderen beschriebenen Formaten, kannst du Inhalt und Gestaltung dieser Mail leicht anpassen. Die Vorlage für den EML-Dateianhang heißt `bill.tpl.eml` und befindet sich im Ordner `xhshop/templates/frontend/confirmation_email/`. Bis auf die erste Zeile handelt es sich um eine einfache html-Datei. Die erste Zeile wird als **Betreff** verwendet. Bearbeiten kannst du diese Vorlagendatei am besten mit einem geeigneten Textediteor. Die Kodierung sollte in utf-8 (ohne BOM) erfolgen.
 
 Die verfügbaren Platzhalter findest du in der Datei `xhshop/classes/FrontEndController.php` ab folgender Zeile:
 ```php
