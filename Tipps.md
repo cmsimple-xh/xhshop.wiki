@@ -7,8 +7,9 @@
 * [Fehler beim Mail-Versand aufspüren](#fehler-beim-mail-versand-aufsp%C3%BCren)
 * [Nachlässe, Rabatte &hellip; und Mindestbestellwert](#nachl%C3%A4sse-rabatte--und-mindestbestellwert)
 * [Erforderliche Felder markieren](#erforderliche-felder-markieren)
-* [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
-* [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
+* [E-Mail-Anhänge](#e-mail-anh%C3%A4nge)
+    * [Rechnungsvorlage (rtf) für eigene Zwecke anpassen](#rechnungsvorlage-rtf-f%C3%BCr-eigene-zwecke-anpassen)
+    * [CSV-Datei für eigene Zwecke anpassen](#csv-datei-f%C3%BCr-eigene-zwecke-anpassen)
 
 ***
 ## Im Wiki suchen
@@ -62,9 +63,9 @@ label.xhsFormLabel.xhsRequired::before {
 
 [top](#)
 
-# E-Mail-Anhänge
+## E-Mail-Anhänge
 
-## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
+### Rechnungsvorlage (rtf) für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = rtf` gewählt hast.
 
 Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
@@ -84,7 +85,7 @@ $replacements = array( ...
 
 [top](#)
 
-## CSV-Datei für eigene Zwecke anpassen
+### CSV-Datei für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = csv` gewählt hast.
 
 **CSV** (_Comma-separated values_ oder _Character-separated values_) Dieser Mail-Anhang ist vor allem dazu gedacht, Daten in andere Programme zu übernehmen. Enthalten sind so ziemlich alle Daten, die während eines Bestellvorgangs erfasst wurden. Der einfachste Weg ist, den CSV-Mail-Anhang direkt in einer Tabellenkalkulation (Excel, Calc oder Ähnliches) zu öffnen. Von dort können die Zelleninhalte leicht per Copy&Paste in andere Programme übertragen werden. Die meisten Buchhaltungs- oder Warenwirtschaftssysteme haben aber auch einen CSV-Import-Filter, mit dem ein Direktimport noch komfortabler ist. Es ist ein Leichtes, die Vorlage für den Versand dieser Datei zu verändern und an deine speziellen Bedürfnisse/ dein Weiterverarbeitungsprogramm anzupassen.
