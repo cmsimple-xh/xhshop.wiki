@@ -62,6 +62,8 @@ label.xhsFormLabel.xhsRequired::before {
 
 [top](#)
 
+# E-Mail-Anhänge
+
 ## Rechnungsvorlage (rtf) für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = rtf` gewählt hast.
 
@@ -82,7 +84,6 @@ $replacements = array( ...
 
 [top](#)
 
-# E-Mail-Anhänge
 ## CSV-Datei für eigene Zwecke anpassen
 > **Hinweis:** Dieser Tipp ist nur relevant, wenn du in der [Shop-Konfiguration](https://github.com/cmsimple-xh/xhshop/wiki/Konfiguration#abschnitt-shop) `Bill format = csv` gewählt hast.
 
