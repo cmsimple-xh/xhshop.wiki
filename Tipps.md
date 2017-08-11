@@ -69,7 +69,7 @@ Nach jeder Bestellung erhältst du eine E-Mail von deinem Shop, die alle für de
 Welche Daten in den Dateien enthalten sein sollen und wie sie gestaltet sind, kannst du völlig frei nach deinen Bedürfnissen anpassen. Dazu gibt es jeweils eine Vorlagendatei im Verzeichnis `plugins/xhshop/templates/frontend/confirmation_email/`. Die Dateinamen enthalten zur besseren Unterscheidung jeweils ein `.tpl`. Die mitgelieferten Beispieldateien (die wirklich nur zu Demonstrationszwecken geeignet sind) heißen also: `bill.tpl.rtf`, `bill.tpl.csv` und  `bill.tpl.eml`. Es ist durchaus möglich noch weitere Dateien anzulegen. Wichtig ist dabei nur, dass es eine Vorlagendatei (in einem der drei Formate) im genannten Ordner gibt &ndash; zum Beispiel: `daten.tpl.csv` &ndash; und der entsprechende Eintrag unter [Sprache: Email bills](https://github.com/cmsimple-xh/xhshop/wiki/Sprache#abschnitt-config) vorgenommen wird. Der Beispiel-Eintrag hieße dann dort: `daten.csv`. Im Folgenden werden die Möglichkeiten der einzelnen Datei-Formate näher beschrieben.
 
 ### RTF-Datei für eigene Zwecke anpassen
-Nach jeder Bestellung erhältst du eine Bestellbestätigungs-E-Mail, die auch der Kunde erhält. Bei dir ist im Anhang zusätzlich eine Rechnungsvorlage `bill.rtf`. Du kannst diese Datei als Rechnung vervollständigen und an den Kunden versenden oder als Vorlage für eine eigene Rechnung verwenden.
+Die RTF-Datei ist in erster Linie dazu gedacht, eine Art Rechnung oder Lieferschein zu erhalten, die du an den Kunden versenden kannst oder für deine eigene Buchhaltung ablegst.
 
 Die Rechnungsgestaltung ist in der Datei `bill.tpl.rtf` (Rich Text Format) festgelegt, die im Ordner `xhshop/templates/frontend/confirmation_email/` liegt. Du kannst `bill.tpl.rtf` beliebig umgestalten &ndash; Texte, Grafik oder Tabellen hinzufügen, formatieren, ändern oder löschen. Es ist sinnvoll, zu Beginn eine Sicherungskopie von `bill.tpl.rtf` anzulegen. Das Ergebnis deiner  Änderungen in `bill.tpl.rtf` siehst du nach einem Testkauf in der angehängten `bill.rtf`.
 
@@ -99,6 +99,18 @@ Es steht dir völlig frei diese Vorlagendatei beliebig zu ändern. Du kannst die
 Besonders zu beachten ist die Zeile:<br>
 `%pa%;%pname%;%pvat%;%pprice%;%psum%`<br>
 Diese Zeile enthält die bestellten Artikel. Sie wird solange wiederholt, bis alle bestellten Artikel aufgelistet sind.
+
+Die verfügbaren Platzhalter findest du in der Datei `xhshop/classes/FrontEndController.php` ab folgender Zeile:
+```php
+$replacements = array( ...
+```
+
+[top](#)
+
+### Die EML-Datei
+Diese Datei ist dazu gedacht, eine komplett fertige E-Mail verfügbar zu haben um sie zum Beispiel als Versandbestätigung an den Kunden zu senden. Also, nachdem du die bestellten Artikel zum Versand gegeben hast, öffnest du diesen Anhang. Es erscheint in deinem Mailprogramm eine Mail, als ob du sie ganz normal erhalten hättest. Jetzt wählst du im Mail-Programm "Nachricht als neu bearbeiten". In Thunderbird funktioniert das mit `Strg-E`. Damit hast du eine versandfertige E-Mail mit allen erforderlichen Daten, die du abschicken kannst.
+
+Wie auch bei den anderen beschriebenen Formaten, kannst du Inhalt und Gestaltung dieser Mail leicht anpassen. Die Vorlage für den EML-Dateianhang heißt `bill.tpl.eml` und befindet sich im Ordner `xhshop/templates/frontend/confirmation_email/`. Bis auf die erste Zeile handelt es sich um eine einfache html-Datei. Die erste Zeile wird als **Betreff** verwendet.
 
 Die verfügbaren Platzhalter findest du in der Datei `xhshop/classes/FrontEndController.php` ab folgender Zeile:
 ```php
