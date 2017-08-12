@@ -78,7 +78,7 @@ Zunächst fällt auf, dass es mehrere Zeilen gibt mit jeweils einem Länderkürz
 Der erste Wert `1=4.50;` bedeutet: Von 0 bis 1kg betragen die Versandkosten 4,50 €.<br>
 Der zweite Wert `3= 6.25;` bedeutet: Von 1 bis 3kg betragen die Versandkosten 6,25 €.<br>
 Der dritte Wert `6= 9.75;` bedeutet: Von 3 bis 6kg betragen die Versandkosten 9,75 €.<br>
-Der letzte Wert in einer Zeile bedeutet immer die höchsmöglichen Versandkosten, im Beispiel also: Alles, was mehr als 6kg wiegt, wird 24,00 € kosten.<br>
+Der letzte Wert in einer Zeile bedeutet immer die höchstmöglichen Versandkosten, im Beispiel also: Alles, was mehr als 6kg wiegt, wird 24,00 € kosten.<br>
 Hast du das Prinzip erkannt? Beginnend mit 0 (Null, die nicht explizit aufgeführt ist) gibt es also immer einen Wert `bis` und den entsprechenden Preis dazu. Du kannst die Staffelung auch erweitern, indem du vor dem letzen (Höchst)Preis weitere Stufen einfügst. Beachte, dass diese Reihe logisch und plausibel sein muss. Also: 0-1kg ⇒ 1-3kg ⇒ 3-6kg ⇒ 6kg-unendlich. Die Werte bauen aufeinander auf. Die Richtigkeit dieses Zusammenhangs wird übrigens auch in der System-Prüfung gecheckt.<br>
 Für jedes Land gibt es eine solche Staffelung &ndash; klar, dass der Versand ins Ausland teurer wird.
 
