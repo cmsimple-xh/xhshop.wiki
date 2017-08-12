@@ -16,7 +16,7 @@ Zur Erinnerung: Es könnte ja sein, dass du deinen Shop in zwei oder mehr Sprach
     - Beispiele: Deutschland 1.234.567,00 | USA 1,234,567.00 | Schweiz 1'234'567.00
 - `Shipping unit` &ndash; Voreinstellung `kg`. Die Versandeinheit deiner Shop-Artikel. Wenn du also Artikel als Stück verkaufst, dann trägst du hier in Deutsch `Stück` ein &ndash; entsprechend in Englisch `Piece`. Soweit klar. Ein Stück ist ein Stück ist ein Piece. Das Gleiche bei _Flaschen_: engl. _Bottle_, franz. _Bouteille_ usw.<br>
 Es gibt aber einen kleinen Stolperstein: Angenommen, du verwendest für Deutsch und andere europäische Sprachen die Einheit `kg`. Willst du nun zum Beispiel auf dem amerikanischen Markt aktiv werden, kommst du vielleicht auf die Idee: Aha, die Amis rechnen doch immer mit Pfund und solchen Sachen. Da nehme ich als Einheit `lb` oder `pd`. Das solltest du nicht tun. Ein Kilogramm ist immer und überall 1000g &ndash; aber nicht gleich ein Pfund (lb)! Also: Entweder in allen Sprachen Kilogramm **oder** Pfund. Spätestens bei den Versandkosten käme es sonst zu Differenzen `kg ≠ lb`.
-- `Shipping countries` &ndash; Eine Liste mit den Ländern, in die du liefern möchtest.<br>
+- `Shipping countries` &ndash; Eine Liste mit den Ländern, in die du liefern möchtest. Eine Zeile für jedes Land!<br>
 Beispiel:
     ````
     DE=Deutschland
