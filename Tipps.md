@@ -80,7 +80,7 @@ XH-Shop ersetzt bei der Rechnungsgenerierung nur die in %-Zeichen eingebetteten 
 
 In die Tabellenzeile mit den Platzhaltern `%pa%	| %pname% (%pvat%) | %pprice% | %psum%` werden vom Shop die bestellten Artikel eingetragen. Für jeden Artikel wird eine neue Zeile hinzugefügt.
 
-Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Excel) zu importieren. Wenn die Daten in einer Tabelle stehen, kannst du die Tabellenfelder markieren und in deine Datenbank ziehen. Bei Bedarf kannst du in `billtemplate.rtf` eine eigene Tabelle entwerfen, die alle von dir benötigten Daten enthält, indem du die `%Platzhalter%` in das passende Feld kopierst. Dabei die Schreibweise und Prozentzeichen nicht verändern!
+Du kannst die `bill.rtf` auch verwenden, um die Bestelldaten in eine eigene Kunden- oder Rechnungsverwaltung (z.B. Excel) zu importieren. Wenn die Daten in einer Tabelle stehen, kannst du die Tabellenfelder markieren und in deine Datenbank ziehen. Bei Bedarf kannst du in `bill.tpl.rtf` eine eigene Tabelle entwerfen, die alle von dir benötigten Daten enthält, indem du die `%Platzhalter%` in das passende Feld kopierst. Dabei die Schreibweise und Prozentzeichen nicht verändern!
 
 Die verfügbaren Platzhalter findest du in der Datei `xhshop/classes/FrontEndController.php` ab folgender Zeile:
 ```php
